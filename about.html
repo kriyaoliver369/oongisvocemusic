@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  
+
   <!-- SEO & Social Meta Tags -->
-  <title>Oongisvoce Academy of Music | Vocal Pedagogy, Choral Arts &amp; SCSM Certification | Sabah</title>
-  <meta name="description" content="Established in 2014 in Donggongon, Penampang, Sabah. Oongisvoce Academy of Music is the premier academy for vocal mastery, The OV Singers, and St. Cecilia School of Music (Australia) certification.">
+  <title>About Oongisvoce Academy of Music (OVAM) | Legacy, Impact &amp; Faculty | Sabah</title>
+  <meta name="description" content="Founded in March 2014 in Donggongon, Penampang, Oongisvoce Academy of Music (OVAM) is Sabah's premier vocal conservatory, choral hub, and SCSM International examination center with over 1,500 international music exam achievers certified since 2014.">
   <meta name="author" content="Oongisvoce Academy of Music">
-  
+
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://oongisvocemusic.com/">
-  <meta property="og:title" content="Oongisvoce Academy of Music | Cultivating Vocal Mastery &amp; Artistic Distinction">
-  <meta property="og:description" content="Sabah's premier vocal institute, choral center, and St. Cecilia School of Music (Australia) partner center in Penampang.">
+  <meta property="og:url" content="https://oongisvocemusic.com/about.html">
+  <meta property="og:title" content="About Oongisvoce Academy of Music | Sabah's Voice, The World's Standard">
+  <meta property="og:description" content="Discover twelve years of vocal mastery, international SCSM certification, choral championships, and cultural leadership in Sabah.">
 
   <!-- Google Web Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,42 +23,47 @@
 
   <style>
     :root {
-      --bg-dark: #0a0a0d;
-      --bg-surface: #121217;
-      --bg-card: rgba(22, 22, 29, 0.85);
+      --midnight-deep: #060c1a;
+      --midnight-main: #0a1428;
+      --midnight-surface: #0f1d38;
+      --midnight-card: rgba(11, 22, 44, 0.92);
       --gold-primary: #d4af37;
       --gold-light: #f7e7a9;
       --gold-champagne: #faebd7;
-      --gold-gradient: linear-gradient(135deg, #f7e7a9 0%, #d4af37 55%, #997424 100%);
-      --text-main: #f4f4f6;
-      --text-secondary: #a7a7b8;
-      --text-muted: #727284;
-      --border-gold: rgba(212, 175, 55, 0.25);
-      --border-gold-hover: rgba(212, 175, 55, 0.65);
+      --gold-gradient: linear-gradient(135deg, #f7e7a9 0%, #d4af37 55%, #a07a22 100%);
+      --gold-bg-gradient: linear-gradient(145deg, #ecd382 0%, #d4af37 48%, #b99028 100%);
+      --text-main: #f4f6fb;
+      --text-secondary: #bcc5da;
+      --text-muted: #8492b0;
+      --text-on-gold: #0a1428;
+      --text-on-gold-sub: #1c2a44;
+      --border-gold: rgba(212, 175, 55, 0.32);
+      --border-gold-hover: rgba(247, 231, 169, 0.72);
       --radius-sm: 8px;
       --radius-md: 14px;
       --radius-lg: 20px;
-      --shadow-lux: 0 16px 40px rgba(0, 0, 0, 0.7);
+      --shadow-lux: 0 18px 42px rgba(4, 9, 20, 0.55);
       --transition: all 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; font-size: 16px; }
     body {
-      background-color: var(--bg-dark);
+      background-color: var(--midnight-deep);
       color: var(--text-main);
       font-family: 'Montserrat', sans-serif;
-      line-height: 1.65;
+      line-height: 1.7;
       overflow-x: hidden;
       width: 100%;
     }
 
-    h1, h2, h3, .brand-name {
+    h1, h2, h3, h4, .brand-name {
       font-family: 'Cinzel', serif;
       letter-spacing: 0.03em;
       font-weight: 700;
     }
     p { color: var(--text-secondary); margin-bottom: 1rem; }
+    a { color: inherit; }
 
     .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
     .text-gold-gradient {
@@ -66,20 +71,79 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .text-gold { color: var(--gold-light); text-decoration: none; font-weight: 500; }
+    .text-midnight-accent {
+      color: var(--midnight-deep);
+      text-decoration: underline;
+      text-decoration-color: rgba(6, 12, 26, 0.35);
+      text-underline-offset: 6px;
+    }
 
-    /* Glass Panels */
+    /* ==========================================================================
+       ALTERNATING SECTION THEMES (MIDNIGHT BLUE <-> GOLD)
+       ========================================================================== */
+    .section-padding { padding: 86px 0; position: relative; }
+
+    /* Midnight Blue Section */
+    .section-midnight {
+      background:
+        radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.09) 0%, transparent 50%),
+        radial-gradient(circle at 12% 85%, rgba(30, 62, 122, 0.22) 0%, transparent 55%),
+        linear-gradient(180deg, #0a1428 0%, #070f20 100%);
+      color: var(--text-main);
+    }
+    .section-midnight .section-tag { color: var(--gold-light); }
+    .section-midnight .section-title { color: #ffffff; }
+    .section-midnight .section-subtitle { color: var(--text-secondary); }
+
+    /* Burnished Gold Section */
+    .section-gold {
+      background:
+        radial-gradient(circle at 15% 18%, rgba(255, 248, 220, 0.32) 0%, transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(120, 86, 14, 0.24) 0%, transparent 50%),
+        var(--gold-bg-gradient);
+      color: var(--text-on-gold);
+      border-top: 1px solid rgba(255, 244, 200, 0.55);
+      border-bottom: 1px solid rgba(10, 20, 40, 0.28);
+    }
+    .section-gold .section-tag {
+      color: var(--midnight-deep);
+      background: rgba(10, 20, 40, 0.1);
+      padding: 5px 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(10, 20, 40, 0.2);
+    }
+    .section-gold .section-title { color: var(--midnight-deep); }
+    .section-gold .section-subtitle { color: var(--text-on-gold-sub); font-weight: 500; }
+    .section-gold > .container > p,
+    .section-gold .origin-copy p { color: var(--text-on-gold-sub); font-weight: 450; }
+    .section-gold .origin-copy strong { color: var(--midnight-deep); }
+
+    /* Glass & Midnight Cards */
     .glass-panel {
-      background: var(--bg-card);
+      background: var(--midnight-card);
       border: 1px solid var(--border-gold);
       border-radius: var(--radius-md);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       box-shadow: var(--shadow-lux);
       transition: var(--transition);
+      color: var(--text-main);
     }
     .glass-panel:hover {
       border-color: var(--border-gold-hover);
+      transform: translateY(-3px);
+    }
+    .glass-panel p { color: var(--text-secondary); }
+
+    /* Cards floating on Gold sections get crisp dark midnight contrast */
+    .section-gold .glass-panel {
+      background: linear-gradient(160deg, #0b162c 0%, #070e1e 100%);
+      border: 1px solid rgba(247, 231, 169, 0.45);
+      box-shadow: 0 20px 44px rgba(10, 20, 40, 0.34);
+    }
+    .section-gold .glass-panel:hover {
+      border-color: #ffffff;
+      box-shadow: 0 24px 52px rgba(10, 20, 40, 0.48);
     }
 
     /* Buttons */
@@ -89,7 +153,7 @@
       justify-content: center;
       gap: 10px;
       font-family: 'Montserrat', sans-serif;
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.08em;
@@ -103,8 +167,8 @@
     }
     .btn-gold {
       background: var(--gold-gradient);
-      color: #0c0c0e;
-      box-shadow: 0 4px 18px rgba(212, 175, 55, 0.35);
+      color: #081021;
+      box-shadow: 0 4px 18px rgba(212, 175, 55, 0.32);
     }
     .btn-gold:hover {
       transform: translateY(-2px);
@@ -116,12 +180,13 @@
       color: var(--gold-light);
     }
     .btn-outline-gold:hover {
-      background: rgba(212, 175, 55, 0.12);
+      background: rgba(212, 175, 55, 0.14);
       border-color: var(--gold-light);
+      transform: translateY(-2px);
     }
     .btn-whatsapp {
       background: #25D366;
-      color: #0b1a10;
+      color: #08190e;
       box-shadow: 0 4px 16px rgba(37, 211, 102, 0.28);
     }
     .btn-whatsapp:hover {
@@ -131,20 +196,18 @@
     }
     .btn-sm { padding: 9px 18px; font-size: 0.78rem; }
 
-    /* Sections */
-    .section-padding { padding: 80px 0; }
-    .section-header { text-align: center; max-width: 760px; margin: 0 auto 45px auto; }
+    /* Section Headers */
+    .section-header { text-align: center; max-width: 820px; margin: 0 auto 48px auto; }
     .section-tag {
       display: inline-block;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
       letter-spacing: 0.2em;
-      color: var(--gold-primary);
-      margin-bottom: 10px;
-      font-weight: 600;
+      margin-bottom: 12px;
+      font-weight: 700;
     }
-    .section-title { font-size: 2.2rem; margin-bottom: 14px; line-height: 1.25; }
-    .section-subtitle { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.7; }
+    .section-title { font-size: 2.25rem; margin-bottom: 14px; line-height: 1.24; }
+    .section-subtitle { font-size: 0.98rem; line-height: 1.75; margin-bottom: 0; }
 
     /* ==========================================================================
        HEADER & NAVIGATION
@@ -153,15 +216,15 @@
       position: fixed;
       top: 0; left: 0; right: 0;
       z-index: 1000;
-      background: rgba(10, 10, 13, 0.9);
+      background: rgba(6, 12, 26, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.22);
       transition: var(--transition);
     }
     .site-header.scrolled {
-      background: rgba(8, 8, 10, 0.98);
-      box-shadow: 0 8px 25px rgba(0,0,0,0.85);
+      background: rgba(5, 10, 22, 0.98);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.7);
     }
     .nav-container {
       display: flex;
@@ -179,7 +242,7 @@
       width: 42px;
       height: 42px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(212, 175, 55, 0.28) 0%, rgba(17, 17, 22, 0.95) 80%);
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.28) 0%, rgba(10, 20, 40, 0.95) 80%);
       border: 1px solid var(--gold-primary);
       display: flex;
       align-items: center;
@@ -190,10 +253,7 @@
       font-size: 1.15rem;
       flex-shrink: 0;
     }
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-    }
+    .brand-text { display: flex; flex-direction: column; }
     .brand-name { font-size: 1.1rem; color: #fff; line-height: 1.1; }
     .brand-subtitle {
       font-size: 0.62rem;
@@ -208,10 +268,19 @@
       color: var(--text-secondary);
       text-decoration: none;
       transition: var(--transition);
+      position: relative;
     }
     .nav-link:hover, .nav-link.active { color: var(--gold-light); }
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      left: 0; right: 0; bottom: -6px;
+      height: 2px;
+      background: var(--gold-gradient);
+      border-radius: 2px;
+    }
     .nav-actions { display: flex; align-items: center; gap: 14px; }
-    
+
     .mobile-toggle {
       display: none;
       background: none;
@@ -231,7 +300,7 @@
     /* Mobile Drawer */
     .drawer-backdrop {
       position: fixed; inset: 0;
-      background: rgba(0,0,0,0.85);
+      background: rgba(3, 6, 14, 0.85);
       z-index: 1050;
       opacity: 0; pointer-events: none;
       transition: var(--transition);
@@ -241,7 +310,7 @@
       position: fixed;
       top: 0; bottom: 0; right: -300px;
       width: 280px;
-      background: var(--bg-surface);
+      background: var(--midnight-main);
       border-left: 1px solid var(--border-gold);
       z-index: 1100;
       padding: 24px;
@@ -259,424 +328,670 @@
       display: flex;
       justify-content: space-between;
       padding-bottom: 10px;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
     }
-    .mobile-nav-link:hover { color: var(--gold-primary); }
+    .mobile-nav-link:hover, .mobile-nav-link.active { color: var(--gold-light); }
+    .drawer-close-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.7rem;
+      cursor: pointer;
+      line-height: 1;
+    }
 
     /* ==========================================================================
-       HERO SECTION
+       SECTION 1: HERO MANIFESTO (MIDNIGHT BLUE)
        ========================================================================== */
-    .hero {
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      padding-top: 90px;
-      padding-bottom: 40px;
-      background: radial-gradient(circle at 80% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 60%);
+    .about-hero {
+      padding: 138px 0 80px 0;
     }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 40px;
-      align-items: center;
+    .hero-manifesto {
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: center;
     }
-    .hero-badge {
+    .hero-eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: rgba(212, 175, 55, 0.1);
+      gap: 10px;
+      background: rgba(212, 175, 55, 0.12);
       border: 1px solid var(--border-gold);
-      padding: 6px 14px;
+      padding: 7px 18px;
       border-radius: 30px;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
       color: var(--gold-light);
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+    .about-hero-title {
+      font-size: 3.15rem;
+      line-height: 1.16;
       margin-bottom: 20px;
+      color: #fff;
     }
-    .hero-title { font-size: 2.85rem; line-height: 1.2; margin-bottom: 18px; }
-    .hero-desc { font-size: 1rem; color: var(--text-secondary); margin-bottom: 30px; line-height: 1.75; }
-    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 36px; }
+    .about-hero-lead {
+      font-size: 1.12rem;
+      color: var(--gold-champagne);
+      font-weight: 400;
+      max-width: 780px;
+      margin: 0 auto 20px auto;
+      line-height: 1.75;
+    }
+    .about-hero-body {
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+      max-width: 790px;
+      margin: 0 auto 34px auto;
+      line-height: 1.8;
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 44px;
+    }
 
-    .stats-strip {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-      border-top: 1px solid rgba(212, 175, 55, 0.2);
-      padding-top: 24px;
+    .quick-jump {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 44px;
     }
-    .stat-num {
-      display: block;
-      font-family: 'Cinzel', serif;
-      font-size: 1.7rem;
-      font-weight: 700;
+    .jump-pill {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 7px 14px;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+    .jump-pill:hover {
+      background: rgba(212, 175, 55, 0.18);
       color: var(--gold-light);
+      border-color: var(--gold-primary);
     }
-    .stat-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
 
-    .hero-visual { width: 100%; }
-    .hero-card-stack {
-      position: relative;
+    /* Stature Bar */
+    .stature-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 14px;
+    }
+    .stature-card {
+      padding: 22px 14px;
+      text-align: center;
       display: flex;
       flex-direction: column;
+      justify-content: center;
     }
-    .hero-main-card {
+    .stature-num {
+      font-family: 'Cinzel', serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+    .stature-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+    .stature-sub {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+      margin-bottom: 0;
+    }
+
+    /* ==========================================================================
+       SECTION 2: ORIGIN & ETHOS (GOLD)
+       ========================================================================== */
+    .origin-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .origin-etymology {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin: 24px 0 26px 0;
+    }
+    .etymology-box {
+      padding: 20px;
+      background: linear-gradient(160deg, #0b162c 0%, #070e1e 100%);
+      border: 1px solid rgba(247, 231, 169, 0.45);
+      border-radius: var(--radius-sm);
+      box-shadow: 0 12px 28px rgba(10, 20, 40, 0.25);
+    }
+    .etymology-word {
+      font-family: 'Cinzel', serif;
+      font-size: 1.12rem;
+      color: var(--gold-light);
+      margin-bottom: 6px;
+    }
+    .etymology-desc {
+      font-size: 0.82rem;
+      color: var(--text-secondary) !important;
+      margin-bottom: 0;
+    }
+    .origin-visual-frame {
       position: relative;
       border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid var(--border-gold);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
-      height: 420px;
+      border: 2px solid var(--midnight-deep);
+      box-shadow: 0 22px 52px rgba(6, 12, 26, 0.45);
     }
-    .hero-main-card img {
+    .origin-visual-frame img {
       width: 100%;
-      height: 100%;
+      height: 440px;
       object-fit: cover;
-      filter: brightness(0.88);
+      display: block;
+      filter: brightness(0.92);
     }
-    .hero-card-overlay {
+    .origin-visual-caption {
       position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(10, 10, 13, 0.95) 15%, transparent 70%);
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
+      inset: auto 0 0 0;
       padding: 24px;
+      background: linear-gradient(to top, rgba(6, 12, 26, 0.96) 22%, transparent 100%);
     }
-
-    .hero-floating-badge {
-      position: relative;
-      margin-top: 18px;
-      width: 100%;
-      background: rgba(17, 17, 23, 0.95);
-      border: 1px solid var(--gold-primary);
-      border-radius: var(--radius-md);
-      padding: 14px 18px;
+    .origin-plaque {
+      margin-top: 16px;
+      padding: 16px 20px;
       display: flex;
       align-items: center;
-      gap: 14px;
-      backdrop-filter: blur(12px);
-      box-shadow: var(--shadow-lux);
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    .floating-icon {
-      width: 42px; height: 42px;
-      border-radius: 50%;
-      background: var(--gold-gradient);
-      color: #0c0c0e;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .floating-title { font-weight: 700; color: #fff; font-size: 0.9rem; display: block; }
-    .floating-sub { font-size: 0.78rem; color: var(--gold-light); display: block; }
 
     /* ==========================================================================
-       GRIDS (PILLARS, DISCIPLINES, PROGRAMS)
+       SECTION 3: ECOSYSTEM (MIDNIGHT BLUE)
        ========================================================================== */
-    .pillars-grid, .disciplines-grid, .programs-grid {
+    .ecosystem-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
-    .pillar-card { padding: 30px 24px; }
-    .pillar-icon {
-      width: 52px; height: 52px;
-      border-radius: var(--radius-sm);
-      background: rgba(212, 175, 55, 0.12);
-      border: 1px solid var(--border-gold);
-      color: var(--gold-primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-    .pillar-title { font-size: 1.18rem; margin-bottom: 10px; color: #fff; }
-    .pillar-desc { font-size: 0.9rem; line-height: 1.65; margin-bottom: 0; }
-
-    .discipline-card {
-      padding: 26px;
+    .eco-card {
+      padding: 32px 26px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
     }
-    .discipline-header { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
-    .discipline-icon-box {
-      width: 42px; height: 42px;
-      border-radius: var(--radius-sm);
-      background: rgba(212, 175, 55, 0.1);
+    .eco-number {
+      font-family: 'Cinzel', serif;
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: rgba(212, 175, 55, 0.26);
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .eco-role {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-primary);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .eco-title {
+      font-size: 1.25rem;
+      color: #fff;
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+    .eco-desc {
+      font-size: 0.89rem;
+      line-height: 1.72;
+      flex-grow: 1;
+      margin-bottom: 18px;
+    }
+    .eco-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      padding: 5px 12px;
+      border-radius: 20px;
+      background: rgba(212, 175, 55, 0.12);
       border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       SECTION 4: SIX PILLARS OF IMPACT (GOLD)
+       ========================================================================== */
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .impact-card {
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+    }
+    .impact-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .impact-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius-sm);
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--gold-light);
       flex-shrink: 0;
     }
-    .discipline-name { font-size: 1.1rem; color: #fff; }
-    .discipline-desc { font-size: 0.88rem; line-height: 1.6; flex-grow: 1; }
-    .discipline-meta {
-      display: flex; justify-content: space-between; align-items: center;
-      padding-top: 14px; margin-top: 14px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-      font-size: 0.78rem; color: var(--text-muted);
+    .impact-kicker {
+      display: block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--gold-primary);
+      font-weight: 600;
+      margin-bottom: 3px;
     }
+    .impact-title {
+      font-size: 1.2rem;
+      color: #fff;
+      line-height: 1.3;
+    }
+    .impact-card p {
+      font-size: 0.9rem;
+      line-height: 1.72;
+    }
+    .impact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+    }
+    .impact-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+    .impact-list li::before {
+      content: '✦';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--gold-primary);
+      font-size: 0.72rem;
+    }
+    .impact-list strong { color: #fff; }
 
-    /* Program Cards */
-    .program-filters {
-      display: flex; justify-content: center; gap: 10px;
-      margin-bottom: 35px; flex-wrap: wrap;
+    /* ==========================================================================
+       SECTION 5: CHRONICLE TIMELINE (MIDNIGHT BLUE)
+       ========================================================================== */
+    .timeline-filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 38px;
     }
     .filter-btn {
       background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(212, 175, 55, 0.2);
+      border: 1px solid rgba(212, 175, 55, 0.28);
       color: var(--text-secondary);
       padding: 8px 18px;
       border-radius: 30px;
+      font-family: inherit;
       font-size: 0.82rem;
       cursor: pointer;
       transition: var(--transition);
     }
     .filter-btn.active, .filter-btn:hover {
       background: var(--gold-gradient);
-      color: #0c0c0e;
+      color: #081021;
       border-color: var(--gold-primary);
       font-weight: 600;
     }
 
-    .program-card {
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
+    .timeline-wrapper {
       position: relative;
+      max-width: 960px;
+      margin: 0 auto;
+      padding-left: 34px;
     }
-    .program-card-badge {
+    .timeline-wrapper::before {
+      content: '';
       position: absolute;
-      top: 14px; right: 14px;
-      background: rgba(10, 10, 13, 0.9);
-      border: 1px solid var(--gold-primary);
-      color: var(--gold-light);
-      font-size: 0.7rem;
-      padding: 4px 10px;
-      border-radius: 20px;
-      backdrop-filter: blur(8px);
-      z-index: 2;
+      left: 11px;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--gold-primary), rgba(212, 175, 55, 0.18));
     }
-    .program-card-img { height: 200px; width: 100%; overflow: hidden; background: #1a1a24; }
-    .program-card-img img {
-      width: 100%; height: 100%; object-fit: cover;
-      transition: transform 0.4s ease;
+    .timeline-item {
+      position: relative;
+      margin-bottom: 20px;
+      padding: 22px 26px;
     }
-    .program-card:hover .program-card-img img { transform: scale(1.05); }
-    .program-card-body {
-      padding: 22px;
+    .timeline-item:last-child { margin-bottom: 0; }
+    .timeline-dot {
+      position: absolute;
+      left: -30px;
+      top: 26px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--midnight-deep);
+      border: 3px solid var(--gold-primary);
+      box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.16);
+    }
+    .timeline-header {
       display: flex;
-      flex-direction: column;
-      flex-grow: 1;
+      align-items: baseline;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
     }
-    .program-title { font-size: 1.12rem; margin-bottom: 10px; color: #fff; }
-    .program-snippet { font-size: 0.86rem; line-height: 1.6; margin-bottom: 16px; flex-grow: 1; }
-    .program-meta-list {
-      background: rgba(0, 0, 0, 0.35);
-      border-radius: var(--radius-sm);
-      padding: 10px 14px;
-      margin-bottom: 16px;
-      font-size: 0.78rem;
+    .timeline-year {
+      font-family: 'Cinzel', serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      letter-spacing: 0.06em;
     }
-    .meta-row { display: flex; justify-content: space-between; margin-bottom: 5px; }
-    .meta-row:last-child { margin-bottom: 0; }
-    .meta-row span { color: var(--text-muted); }
-    .meta-row strong { color: var(--gold-champagne); }
+    .timeline-title {
+      font-family: 'Cinzel', serif;
+      font-size: 1.08rem;
+      color: #fff;
+      font-weight: 700;
+    }
+    .timeline-desc {
+      font-size: 0.89rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      margin-bottom: 0;
+    }
 
     /* ==========================================================================
-       YOUTUBE EMBED VIDEO PLAYER SYSTEM + PLAYLIST HERO BANNER
+       SECTION 6: THE OV FACULTY (GOLD)
        ========================================================================== */
-    .yt-player-box {
-      padding: 24px;
-      background: #0e0e13;
-      border: 1px solid var(--gold-primary);
-      border-radius: var(--radius-md);
-      margin-bottom: 45px;
-    }
-    .yt-iframe-wrap {
-      position: relative;
-      width: 100%;
-      padding-top: 56.25%;
-      border-radius: var(--radius-sm);
-      overflow: hidden;
-      background: #000;
-      border: 1px solid rgba(212, 175, 55, 0.3);
-    }
-    .yt-iframe-wrap iframe {
-      position: absolute;
-      top: 0; left: 0; width: 100%; height: 100%;
-      border: none;
-    }
-    .yt-playlist-bar {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-      margin-top: 18px;
-    }
-    .yt-playlist-item {
-      padding: 12px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(212, 175, 55, 0.15);
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      transition: var(--transition);
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-    .yt-playlist-item:hover, .yt-playlist-item.active {
-      background: rgba(212, 175, 55, 0.12);
-      border-color: var(--gold-primary);
-    }
-    .yt-track-title { font-size: 0.82rem; font-weight: 600; color: #fff; }
-    .yt-track-desc { font-size: 0.72rem; color: var(--text-muted); }
-
-    /* FEATURED PLAYLIST HANDOFF BANNER */
-    .yt-playlist-banner {
-      margin-top: 18px;
-      padding: 18px 22px;
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.12) 0%, rgba(18, 18, 24, 0.95) 100%);
-      border: 1px solid var(--gold-primary);
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      transition: var(--transition);
-      text-decoration: none;
-    }
-    .yt-playlist-banner:hover {
-      background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(24, 24, 32, 0.98) 100%);
-      border-color: var(--gold-light);
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px rgba(212, 175, 55, 0.18);
-    }
-    .playlist-banner-left {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-    .playlist-icon-disc {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--gold-gradient);
-      color: #0c0c0e;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .playlist-banner-title {
-      font-size: 0.98rem;
-      font-weight: 700;
-      color: #fff;
-      display: block;
-      margin-bottom: 2px;
-    }
-    .playlist-banner-sub {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      display: block;
-    }
-
-    /* Faculty Grid */
     .faculty-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, 1fr);
       gap: 26px;
-      margin-top: 12px;
     }
     .faculty-card {
       display: grid;
-      grid-template-columns: 0.4fr 0.6fr;
+      grid-template-columns: 0.38fr 0.62fr;
       overflow: hidden;
     }
     .faculty-photo {
       position: relative;
       overflow: hidden;
-      background: #15151c;
+      background: #0a1326;
+      min-height: 320px;
     }
     .faculty-photo img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: top center;
+      display: block;
     }
-    .faculty-info { padding: 24px; display: flex; flex-direction: column; justify-content: center; }
-    .faculty-role { font-size: 0.74rem; text-transform: uppercase; color: var(--gold-primary); letter-spacing: 0.14em; }
-    .faculty-name { font-size: 1.35rem; color: #fff; margin: 4px 0 10px 0; }
-    .faculty-credentials { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
-    .credential-pill {
-      background: rgba(212, 175, 55, 0.12);
+    .faculty-tenure {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background: rgba(6, 12, 26, 0.9);
       border: 1px solid var(--border-gold);
       color: var(--gold-light);
-      font-size: 0.7rem;
-      padding: 2px 8px;
-      border-radius: 4px;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      padding: 4px 10px;
+      border-radius: 20px;
+      backdrop-filter: blur(8px);
     }
-    .faculty-bio { font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; }
-
-    /* Form & Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 32px;
-    }
-    .contact-form-card, .studio-info-card { padding: 32px; }
-    .form-group-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .form-group { margin-bottom: 18px; }
-    .form-label { display: block; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 6px; font-weight: 500; }
-    .form-control {
-      width: 100%;
-      background: rgba(10, 10, 14, 0.85);
-      border: 1px solid rgba(212, 175, 55, 0.3);
-      padding: 12px 14px;
-      border-radius: var(--radius-sm);
-      color: #fff;
-      font-family: inherit;
-      font-size: 0.88rem;
-      outline: none;
-      transition: var(--transition);
-    }
-    .form-control:focus {
-      border-color: var(--gold-primary);
-      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
-    }
-    textarea.form-control { min-height: 110px; resize: vertical; }
-
-    .info-item { display: flex; gap: 14px; margin-bottom: 20px; }
-    .info-icon {
-      width: 40px; height: 40px;
-      border-radius: 50%;
-      background: rgba(212, 175, 55, 0.1);
-      border: 1px solid var(--border-gold);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--gold-primary);
-      flex-shrink: 0;
-    }
-    .info-details h5 { font-size: 0.92rem; color: #fff; margin-bottom: 3px; }
-    .info-details p { font-size: 0.84rem; margin-bottom: 0; line-height: 1.55; }
-    .info-details a { color: var(--gold-light); text-decoration: none; }
-
-    .whatsapp-card {
-      background: rgba(37, 211, 102, 0.08);
-      border: 1px solid rgba(78, 250, 144, 0.35);
-      border-radius: var(--radius-sm);
-      padding: 16px 20px;
+    .faculty-info {
+      padding: 26px;
       display: flex;
-      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .faculty-role {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      letter-spacing: 0.14em;
+      font-weight: 600;
+    }
+    .faculty-name {
+      font-size: 1.32rem;
+      color: #fff;
+      margin: 5px 0 12px 0;
+      line-height: 1.25;
+    }
+    .faculty-credentials {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .credential-pill {
+      background: rgba(212, 175, 55, 0.14);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-size: 0.69rem;
+      padding: 3px 9px;
+      border-radius: 4px;
+      font-weight: 500;
+    }
+    .faculty-bio {
+      font-size: 0.86rem;
+      line-height: 1.68;
+      margin-bottom: 0;
+    }
+    .heritage-note {
+      margin-top: 28px;
+      padding: 22px 26px;
+      border-left: 4px solid var(--gold-light);
+      background: linear-gradient(135deg, #0b162c 0%, #070e1e 100%);
+      border-radius: var(--radius-sm);
+      box-shadow: 0 14px 32px rgba(10, 20, 40, 0.28);
+    }
+    .heritage-note p {
+      font-size: 0.89rem;
+      color: var(--gold-champagne);
+      margin-bottom: 0;
+      font-style: italic;
+    }
+
+    /* ==========================================================================
+       SECTION 7: ALUMNI HALL OF DISTINCTION (MIDNIGHT BLUE)
+       ========================================================================== */
+    .alumni-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+    .alumni-card {
+      padding: 28px 24px;
+    }
+    .alumni-card h3 {
+      font-size: 1.15rem;
+      color: var(--gold-light);
+      margin-bottom: 14px;
+    }
+    .alumni-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .alumni-list li {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      line-height: 1.55;
+    }
+    .alumni-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .alumni-list strong {
+      color: #fff;
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .quote-card {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
       justify-content: space-between;
+    }
+    .quote-mark {
+      font-family: 'Cinzel', serif;
+      font-size: 2.5rem;
+      color: var(--gold-primary);
+      line-height: 0.8;
+      margin-bottom: 14px;
+    }
+    .quote-text {
+      font-size: 0.9rem;
+      color: var(--text-main);
+      font-style: italic;
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+    .quote-author {
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+      padding-top: 14px;
+    }
+    .quote-name {
+      display: block;
+      font-weight: 700;
+      color: var(--gold-light);
+      font-size: 0.88rem;
+    }
+    .quote-role {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       SECTION 8: CLOSING INVITATION CTA (GOLD WITH MIDNIGHT CARD)
+       ========================================================================== */
+    .cta-box {
+      padding: 54px 40px;
+      text-align: center;
+      background: linear-gradient(155deg, #0c1730 0%, #060c1a 100%);
+      border: 2px solid rgba(247, 231, 169, 0.5);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 24px 60px rgba(6, 12, 26, 0.45);
+      color: var(--text-main);
+    }
+    .cta-box .section-tag {
+      color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.12);
+      border-color: var(--border-gold);
+    }
+    .cta-box .section-title { color: #fff; }
+    .cta-box .section-subtitle { color: var(--text-secondary); font-weight: 400; }
+
+    .cta-audiences {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      text-align: left;
+      margin: 30px 0 34px 0;
+    }
+    .cta-audience-card {
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(212, 175, 55, 0.24);
+      border-radius: var(--radius-sm);
+    }
+    .cta-audience-card h4 {
+      font-size: 0.95rem;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+    .cta-audience-card p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      margin-bottom: 0;
+      line-height: 1.6;
+    }
+    .cta-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .social-strip {
+      display: flex;
+      justify-content: center;
+      align-items: center;
       gap: 12px;
       flex-wrap: wrap;
+      padding-top: 22px;
+      border-top: 1px solid rgba(212, 175, 55, 0.22);
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+    .social-chip {
+      padding: 6px 14px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      color: var(--gold-light);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+    .social-chip:hover {
+      background: rgba(212, 175, 55, 0.18);
+      border-color: var(--gold-light);
     }
 
-    /* Footer */
+    /* ==========================================================================
+       FOOTER (DEEP MIDNIGHT BLUE)
+       ========================================================================== */
     .site-footer {
-      background: #070709;
+      background: #050a16;
       border-top: 1px solid var(--border-gold);
       padding: 60px 0 30px 0;
     }
@@ -694,81 +1009,39 @@
       letter-spacing: 0.06em;
     }
     .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-    .footer-link { color: var(--text-secondary); text-decoration: none; font-size: 0.84rem; }
+    .footer-link { color: var(--text-secondary); text-decoration: none; font-size: 0.84rem; transition: var(--transition); }
     .footer-link:hover { color: var(--gold-primary); }
 
-    /* Modals & Dialogs */
-    .modal-backdrop {
-      position: fixed; inset: 0;
-      background: rgba(0,0,0,0.85);
-      z-index: 2000;
-      display: none;
-      align-items: center; justify-content: center;
-      padding: 16px;
-      backdrop-filter: blur(8px);
-    }
-    .modal-backdrop.active { display: flex; }
-    .modal-dialog {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-gold);
-      border-radius: var(--radius-md);
-      max-width: 640px; width: 100%;
-      padding: 30px;
-      position: relative;
-      max-height: 88vh;
-      overflow-y: auto;
-    }
-    .modal-close-btn {
-      position: absolute;
-      top: 18px; right: 18px;
-      background: none; border: none;
-      color: var(--text-muted);
-      font-size: 1.6rem; cursor: pointer;
+    /* ==========================================================================
+       RESPONSIVE OVERRIDES
+       ========================================================================== */
+    @media (max-width: 1100px) {
+      .stature-grid { grid-template-columns: repeat(3, 1fr); }
+      .faculty-grid { grid-template-columns: 1fr; }
     }
 
-    /* ==========================================================================
-       MOBILE RESPONSIVENESS OVERRIDES
-       ========================================================================== */
-    @media (max-width: 1024px) {
-      .hero-grid, .faculty-grid, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
-      .pillars-grid, .disciplines-grid, .programs-grid { grid-template-columns: repeat(2, 1fr); }
-      .yt-playlist-bar { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 960px) {
+      .origin-grid, .ecosystem-grid, .impact-grid, .alumni-grid, .testimonials-grid, .cta-audiences, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .about-hero-title { font-size: 2.5rem; }
     }
 
     @media (max-width: 768px) {
       .nav-menu, .nav-actions .btn { display: none; }
       .mobile-toggle { display: flex; }
-      .hero { padding-top: 86px; min-height: auto; }
-      .hero-title { font-size: 2.2rem; }
-      .hero-main-card { height: 350px; }
-      
-      .hero-floating-badge {
-        position: relative;
-        bottom: auto; left: auto; right: auto;
-        margin-top: 14px;
-        width: 100%;
-      }
-
-      .pillars-grid, .disciplines-grid, .programs-grid, .form-group-grid, .yt-playlist-bar {
-        grid-template-columns: 1fr;
-      }
+      .about-hero { padding: 112px 0 58px 0; }
+      .about-hero-title { font-size: 2.05rem; }
+      .section-padding { padding: 64px 0; }
+      .section-title { font-size: 1.8rem; }
+      .stature-grid { grid-template-columns: repeat(2, 1fr); }
+      .origin-etymology { grid-template-columns: 1fr; }
+      .origin-visual-frame img { height: 320px; }
       .faculty-card { grid-template-columns: 1fr; }
-      .faculty-photo { 
-        height: 340px; 
-      }
-      .faculty-photo img {
-        object-position: top center;
-      }
-      .stats-strip { grid-template-columns: repeat(2, 1fr); }
-      .contact-form-card, .studio-info-card { padding: 22px 18px; }
-
-      .yt-playlist-banner {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      .yt-playlist-banner .btn {
-        width: 100%;
-      }
+      .faculty-photo { height: 340px; min-height: 340px; }
+      .cta-box { padding: 34px 20px; }
+      .timeline-wrapper { padding-left: 26px; }
+      .timeline-dot { left: -22px; }
     }
   </style>
 </head>
@@ -779,7 +1052,7 @@
        ======================================================================== -->
   <header class="site-header">
     <div class="container nav-container">
-      <a href="#home" class="brand" aria-label="Oongisvoce Academy of Music">
+      <a href="index.html#home" class="brand" aria-label="Oongisvoce Academy of Music">
         <div class="brand-crest">OV</div>
         <div class="brand-text">
           <span class="brand-name">OONGISVOCE</span>
@@ -788,15 +1061,15 @@
       </a>
 
       <nav class="nav-menu" aria-label="Main Navigation">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="#programs" class="nav-link">Coaching &amp; Programs</a>
-        <a href="#media" class="nav-link">Media &amp; Previews</a>
-        <a href="#contact" class="nav-link">Enrollment</a>
+        <a href="index.html#home" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active" aria-current="page">About</a>
+        <a href="index.html#programs" class="nav-link">Coaching &amp; Programs</a>
+        <a href="index.html#media" class="nav-link">Media &amp; Previews</a>
+        <a href="index.html#contact" class="nav-link">Enrollment</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="#contact" class="btn btn-gold btn-sm">
+        <a href="index.html#contact" class="btn btn-gold btn-sm">
           <span>Enroll Now</span>
         </a>
         <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
@@ -815,601 +1088,724 @@
           <div class="brand-crest" style="width: 36px; height: 36px; font-size: 1rem;">OV</div>
           <span class="brand-name" style="font-size: 1rem;">OONGISVOCE</span>
         </div>
-        <button class="modal-close-btn" id="drawerCloseBtn" style="position: static;" aria-label="Close navigation">&times;</button>
+        <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation">&times;</button>
       </div>
       <nav class="mobile-nav-links">
-        <a href="#home" class="mobile-nav-link active">Home <span>&rarr;</span></a>
-        <a href="about.html" class="mobile-nav-link">About <span>&rarr;</span></a>
-        <a href="#programs" class="mobile-nav-link">Coaching &amp; Programs <span>&rarr;</span></a>
-        <a href="#media" class="mobile-nav-link">Media &amp; Previews <span>&rarr;</span></a>
-        <a href="#contact" class="mobile-nav-link">Enrollment <span>&rarr;</span></a>
+        <a href="index.html#home" class="mobile-nav-link">Home <span>&rarr;</span></a>
+        <a href="about.html" class="mobile-nav-link active">About <span>&rarr;</span></a>
+        <a href="index.html#programs" class="mobile-nav-link">Coaching &amp; Programs <span>&rarr;</span></a>
+        <a href="index.html#media" class="mobile-nav-link">Media &amp; Previews <span>&rarr;</span></a>
+        <a href="index.html#contact" class="mobile-nav-link">Enrollment <span>&rarr;</span></a>
       </nav>
     </div>
     <div>
-      <a href="#contact" class="btn btn-gold" style="width: 100%;">Enroll Now</a>
-      <p style="font-size: 0.75rem; color: var(--text-muted); text-align: center; margin-top: 14px;">
+      <a href="index.html#contact" class="btn btn-gold" style="width: 100%;">Enroll Now</a>
+      <p style="font-size: 0.75rem; color: var(--text-muted); text-align: center; margin-top: 14px; margin-bottom: 0;">
         Donggongon Point, Penampang, Sabah
       </p>
     </div>
   </aside>
 
-  <!-- ========================================================================
-       HERO SECTION
-       ======================================================================== -->
   <main>
-    <section id="home" class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="hero-badge">
-            <span>✨</span>
-            <span>Premier Vocal &amp; Choral Academy in Sabah</span>
+
+    <!-- ======================================================================
+         SECTION 1 (MIDNIGHT BLUE): HERO MANIFESTO & STATURE BAR
+         ====================================================================== -->
+    <section class="about-hero section-midnight">
+      <div class="container">
+        <div class="hero-manifesto">
+          <div class="hero-eyebrow">
+            <span>EST. MARCH 2014</span>
+            <span>&bull;</span>
+            <span>DONGGONGON, PENAMPANG, SABAH</span>
           </div>
-          <h1 class="hero-title">
-            Cultivating <span class="text-gold-gradient">Vocal Mastery</span> &amp; Artistic Distinction
+
+          <h1 class="about-hero-title">
+            Sabah's Voice. <span class="text-gold-gradient">The World's Standard.</span>
           </h1>
-          <p class="hero-desc">
-            Established in 2014 in Donggongon, Penampang, Oongisvoce Academy of Music provides world-class vocal coaching, choral leadership through The OV Singers, and international qualifications under the St. Cecilia School of Music (SCSM Australia).
+
+          <p class="about-hero-lead">
+            For over twelve years, Oongisvoce Academy of Music (OVAM) has transformed raw Bornean talent into internationally certified musicians, national champions, and cultural ambassadors.
           </p>
-          <div class="hero-btns">
-            <a href="#programs" class="btn btn-gold">
-              <span>Explore Programs</span>
-            </a>
-            <a href="#media" class="btn btn-outline-gold">
-              <span>Watch Video Previews</span>
-            </a>
+
+          <p class="about-hero-body">
+            We never set out to be just another neighborhood music centre. From our first studio in Donggongon Point in March 2014, OVAM was built on a bold refusal to accept limits: the belief that world-class vocal mastery, international music diplomas, and championship choral artistry belong in the hands of everyday Sabahans. Today, what began as <em>Oongisvoce Music Mansion</em> stands as one of East Malaysia's most decorated, documented, and culturally influential performing arts institutions.
+          </p>
+
+          <div class="hero-actions">
+            <a href="index.html#programs" class="btn btn-gold">Explore Our Programmes</a>
+            <a href="#faculty" class="btn btn-outline-gold">Meet The OV Faculty</a>
           </div>
 
-          <div class="stats-strip">
-            <div class="stat-item">
-              <span class="stat-num">1,500+</span>
-              <span class="stat-label">Exam Achievers</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num">100%</span>
-              <span class="stat-label">Exam Pass Rate</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num">G1–Dip</span>
-              <span class="stat-label">SCSM Examination Scope</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num">12+</span>
-              <span class="stat-label">Years of Excellence</span>
-            </div>
+          <div class="quick-jump" aria-label="Page Sections">
+            <a href="#origin" class="jump-pill">Suara Bayu Ethos</a>
+            <a href="#ecosystem" class="jump-pill">3-Pillar Ecosystem</a>
+            <a href="#impact" class="jump-pill">Sabah Impact</a>
+            <a href="#chronicle" class="jump-pill">2014–2026 Chronicle</a>
+            <a href="#faculty" class="jump-pill">The OV Faculty</a>
+            <a href="#alumni" class="jump-pill">Alumni Hall</a>
           </div>
         </div>
 
-        <!-- Hero Visual Composition -->
-        <div class="hero-visual">
-          <div class="hero-card-stack">
-            <div class="hero-main-card">
-              <img src="tovs2026b.png" alt="The OV Singers &amp; Faculty">
-              <div class="hero-card-overlay">
-                <h4 style="color: #fff; font-size: 1.25rem;">The OV Singers &amp; Faculty</h4>
-                <p style="color: var(--gold-light); font-size: 0.85rem; margin-bottom: 0;">Harmonizing Sabahan Cultural Heritage &amp; Contemporary Technique</p>
+        <!-- Stature Metric Strip -->
+        <div class="stature-grid">
+          <div class="glass-panel stature-card">
+            <div class="stature-num">12+</div>
+            <div class="stature-label">Years of Legacy</div>
+            <p class="stature-sub">Unbroken impact since March 2014</p>
+          </div>
+          <div class="glass-panel stature-card">
+            <div class="stature-num">1,800+</div>
+            <div class="stature-label">Learners Mentored</div>
+            <p class="stature-sub">Ages 6 to 72 across Sabah</p>
+          </div>
+          <div class="glass-panel stature-card">
+            <div class="stature-num">1,500+</div>
+            <div class="stature-label">Exam Achievers</div>
+            <p class="stature-sub">Incl. 322+ certified in 2024–2026</p>
+          </div>
+          <div class="glass-panel stature-card">
+            <div class="stature-num">44</div>
+            <div class="stature-label">Perfect 100% Scores</div>
+            <p class="stature-sub">From 177 SCSM candidates in 2026</p>
+          </div>
+          <div class="glass-panel stature-card">
+            <div class="stature-num">50+</div>
+            <div class="stature-label">Major Productions</div>
+            <p class="stature-sub">Festivals, recitals &amp; workshops</p>
+          </div>
+          <div class="glass-panel stature-card">
+            <div class="stature-num">135+</div>
+            <div class="stature-label">Archived Works</div>
+            <p class="stature-sub">Verified legacy across social media</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2 (GOLD): ORIGIN & ETHOS (SUARA BAYU)
+         ====================================================================== -->
+    <section id="origin" class="section-padding section-gold">
+      <div class="container">
+        <div class="origin-grid">
+          <div class="origin-copy">
+            <span class="section-tag">Origin &amp; Identity</span>
+            <h2 class="section-title">Born of the Breeze. <span class="text-midnight-accent">Built for the Grand Stage.</span></h2>
+
+            <p>
+              Our name carries our entire philosophy. <strong>Oongisvoce</strong> is a deliberate bridge between two worlds: one foot grounded in the indigenous warmth and musical soul of Borneo, the other standing unapologetically on the classical and contemporary benchmarks of the international conservatory stage.
+            </p>
+
+            <div class="origin-etymology">
+              <div class="etymology-box">
+                <div class="etymology-word">Oongis (Kadazan)</div>
+                <p class="etymology-desc">Meaning <em>breeze</em>: symbolizing our deep Sabahan roots, natural breath, and cultural grace.</p>
+              </div>
+              <div class="etymology-box">
+                <div class="etymology-word">Voce (Italian)</div>
+                <p class="etymology-desc">Meaning <em>voice</em>: honoring classical bel canto discipline, vocal science, and global artistry.</p>
               </div>
             </div>
 
-            <!-- SCSM Badge -->
-            <div class="hero-floating-badge">
-              <div class="floating-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <p>
+              Together, they form <strong>Suara Bayu</strong>: <em>The Voice of the Wind</em>. When co-founders Carrey Oliver and Elton Ciddy Yali opened the studio in March 2014, structured international music certification in Sabah was often treated as a privilege reserved for the few. OVAM dismantled that barrier by creating an accessible, disciplined training system welcoming low- and middle-income families, school choristers, working adults, civil servants, and professional Sabahan artists alike.
+            </p>
+
+            <p style="margin-bottom: 0;">
+              Over the past decade, <em>Oongisvoce Music Mansion</em> matured into <strong>Oongisvoce Academy of Music</strong>: a lasting alma mater where six-year-olds sing their first scales, teenagers capture national championships, and returning alumni walk back onto the stage with pride.
+            </p>
+          </div>
+
+          <div>
+            <div class="origin-visual-frame">
+              <img src="tovs2026b.png" alt="The OV Singers and Oongisvoce Academy of Music">
+              <div class="origin-visual-caption">
+                <span style="display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gold-light); font-weight: 700; margin-bottom: 4px;">The Living Alma Mater</span>
+                <h3 style="color: #fff; font-size: 1.25rem; margin-bottom: 4px;">Suara Bayu in Harmony</h3>
+                <p style="font-size: 0.84rem; color: var(--gold-champagne); margin-bottom: 0;">From Donggongon Point to national convention halls and international festival stages.</p>
               </div>
-              <div class="floating-text">
-                <span class="floating-title">SCSM Official Partner Center</span>
-                <span class="floating-sub">Australia Top Music Exam Board</span>
+            </div>
+
+            <div class="glass-panel origin-plaque">
+              <div>
+                <div style="font-family: 'Cinzel', serif; color: var(--gold-light); font-size: 0.95rem; font-weight: 700;">Listed in Rumah Seni JKKN</div>
+                <div style="font-size: 0.78rem; color: var(--text-secondary);">Recognized under Malaysia's national performing arts directory (MOTAC)</div>
               </div>
+              <span class="eco-badge">Est. March 2014</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Core Pillars -->
-    <section class="section-padding" style="background: rgba(14, 14, 18, 0.6);">
+    <!-- ======================================================================
+         SECTION 3 (MIDNIGHT BLUE): THE OONGISVOCE ECOSYSTEM
+         ====================================================================== -->
+    <section id="ecosystem" class="section-padding section-midnight">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Academic &amp; Choral Standards</div>
-          <h2 class="section-title">The Foundation of <span class="text-gold-gradient">Musical Excellence</span></h2>
+          <span class="section-tag">Institutional Architecture</span>
+          <h2 class="section-title">One Name. <span class="text-gold-gradient">Three Institutional Pillars.</span></h2>
           <p class="section-subtitle">
-            We merge rigorous vocal science with stage presentation, preparing musicians from foundational breath work to international concert diplomas.
+            OVAM is far more than a single tuition studio. Our impact across Sabah is powered by an integrated three-arm creative ecosystem trusted by families, cultural ministries, and international examination boards.
           </p>
         </div>
 
-        <div class="pillars-grid">
-          <div class="glass-panel pillar-card">
-            <div class="pillar-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <h3 class="pillar-title">International SCSM Accreditation</h3>
-            <p class="pillar-desc">
-              Official examination partner in Sabah for the St. Cecilia School of Music (Australia). Accredited graded tracks from Grade 1 through Associate, Licentiate, and Fellowship Diplomas.
+        <div class="ecosystem-grid">
+          <article class="glass-panel eco-card">
+            <div class="eco-number">01</div>
+            <span class="eco-role">The Conservatory &amp; Exam Hub</span>
+            <h3 class="eco-title">Oongisvoce Academy of Music (OVAM)</h3>
+            <p class="eco-desc">
+              Our flagship teaching studio at Lot 6/7, Donggongon Point and Malaysia coordination hub for St. Cecilia School of Music (SCSM) International (Australia). Delivering 1-on-1 vocal and instrumental mastery, music theory, international exam coaching, and hybrid online mentorship.
             </p>
-          </div>
+            <span class="eco-badge">SCSM Malaysia Coordination Hub</span>
+          </article>
 
-          <div class="glass-panel pillar-card">
-            <div class="pillar-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            </div>
-            <h3 class="pillar-title">Pedagogical Vocal Science</h3>
-            <p class="pillar-desc">
-              Directed by Fellow Carrey Oliver, instruction focuses on appoggio breathing mechanics, vowel acoustic resonance, vocal break smoothing, and polyphonic choral blend.
+          <article class="glass-panel eco-card">
+            <div class="eco-number">02</div>
+            <span class="eco-role">The Cultural &amp; Choral Wing</span>
+            <h3 class="eco-title">The OV Singers Club Sabah</h3>
+            <p class="eco-desc">
+              Officially registered under the Malaysian Registrar of Societies (est. 2020) and home to our flagship community choir, The OV Singers (founded 2015). Advancing disciplined polyphonic choral singing, international touring, and the preservation of Sabahan folk heritage.
             </p>
-          </div>
+            <span class="eco-badge">ROS-Registered Cultural Society</span>
+          </article>
 
-          <div class="glass-panel pillar-card">
-            <div class="pillar-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
-            </div>
-            <h3 class="pillar-title">Stage &amp; Performance Arena</h3>
-            <p class="pillar-desc">
-              Home to The OV Singers, our celebrated community ensemble performing at the Sabah State Harvest Festival (Pesta Kaamatan), regional choral symphonies, and state functions.
+          <article class="glass-panel eco-card">
+            <div class="eco-number">03</div>
+            <span class="eco-role">Festival, Corporate &amp; Talent Arm</span>
+            <h3 class="eco-title">Oongisvoce Resource Management (ORM)</h3>
+            <p class="eco-desc">
+              Our licensed event and talent production arm (est. 2023), producing MOTAC-supported state festivals, gala concerts, original music releases, TAKSIR vocal assessment workshops, and HRDC-certified corporate choir and workplace wellbeing programmes for government and GLC teams.
             </p>
-          </div>
+            <span class="eco-badge">Licensed Event &amp; HRDC Partner</span>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ========================================================================
-         COACHING & SPECIALIZED PROGRAMS
-         ======================================================================== -->
-    <section id="programs" class="section-padding">
+    <!-- ======================================================================
+         SECTION 4 (GOLD): SIX PILLARS OF SOCIETAL & CULTURAL IMPACT
+         ====================================================================== -->
+    <section id="impact" class="section-padding section-gold">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Curriculum &amp; Certification</div>
-          <h2 class="section-title">Coaching &amp; <span class="text-gold-gradient">Specialized Programs</span></h2>
+          <span class="section-tag">Proof Over Promises</span>
+          <h2 class="section-title">How OVAM Moved <span class="text-midnight-accent">Sabah's Music Scene Forward</span></h2>
           <p class="section-subtitle">
-            Structured musical pathways ranging from accelerated ensemble performance to internationally recognized music examination diplomas.
+            From visiting international examiners in Penampang to national broadcasts on RTM TV1 and gold medals at KLPAC, our twelve-year record speaks for itself.
           </p>
         </div>
 
-        <div class="program-filters">
-          <button class="filter-btn active" data-filter="all">All Programs</button>
-          <button class="filter-btn" data-filter="choral">Choral &amp; Ensemble</button>
-          <button class="filter-btn" data-filter="vocal">Vocal Solo &amp; Masterclass</button>
-          <button class="filter-btn" data-filter="certification">SCSM Exams &amp; Diplomas</button>
-        </div>
-
-        <div class="programs-grid">
-          <!-- 1. Music Lessons -->
-          <div class="glass-panel program-card" data-category="vocal instrumental">
-            <span class="program-card-badge">Kids, Teens &amp; Adults</span>
-            <div class="program-card-img">
-              <img src="ovmusiclearning.jpg" alt="Music Lessons at Oongisvoce">
-            </div>
-            <div class="program-card-body">
-              <h3 class="program-title">Music Lessons &amp; Instruction</h3>
-              <p class="program-snippet">
-                Structured 1-on-1 private lessons in Piano, Vocal, Guitar, Ukulele, Violin, and Music Theory. Tailored for beginners starting from scratch to advanced learners preparing for international SCSM board exams.
-              </p>
-              <div class="program-meta-list">
-                <div class="meta-row"><span>Disciplines:</span><strong>Piano, Voice, Guitar, Violin, Theory</strong></div>
-                <div class="meta-row"><span>Levels:</span><strong>Beginner to Grade 8 &amp; Leisure</strong></div>
-                <div class="meta-row"><span>Format:</span><strong>Weekly 1-on-1 In-Studio Sessions</strong></div>
-              </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="music-lessons">View Course Details &rarr;</button>
-            </div>
-          </div>
-
-          <!-- 2. SCSM Graded -->
-          <div class="glass-panel program-card" data-category="certification vocal">
-            <span class="program-card-badge">International Board</span>
-            <div class="program-card-img">
-              <img src="scsmawards1.png" alt="SCSM Graded Exams">
-            </div>
-            <div class="program-card-body">
-              <h3 class="program-title">SCSM Graded Exams (Grades 1–8)</h3>
-              <p class="program-snippet">
-                Progressive certified examinations under the St. Cecilia School of Music (Australia). Available for Vocal, Piano, Guitar, Strings, and Theory with diagnostic mock clinics.
-              </p>
-              <div class="program-meta-list">
-                <div class="meta-row"><span>Level:</span><strong>Grade 1 through Grade 8</strong></div>
-                <div class="meta-row"><span>Board:</span><strong>SCSM Australia</strong></div>
-                <div class="meta-row"><span>Pass Rate:</span><strong>100% Proven Record</strong></div>
-              </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="scsm-graded">View Syllabus &rarr;</button>
-            </div>
-          </div>
-
-          <!-- 3. SCSM Diplomas -->
-          <div class="glass-panel program-card" data-category="certification vocal">
-            <span class="program-card-badge">Professional Diplomas</span>
-            <div class="program-card-img">
-              <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=600&auto=format&fit=crop&q=80" alt="SCSM Diplomas">
-            </div>
-            <div class="program-card-body">
-              <h3 class="program-title">SCSM Professional Diplomas</h3>
-              <p class="program-snippet">
-                Concert recital and teaching diplomas recognized globally (DipSCSM, LSCSM, FSCSM). Mentored covering 45-60 min repertoire recitals, program notes, and viva voce defense.
-              </p>
-              <div class="program-meta-list">
-                <div class="meta-row"><span>Level:</span><strong>Associate, Licentiate, Fellow</strong></div>
-                <div class="meta-row"><span>Prerequisite:</span><strong>Grade 8 or Equivalent</strong></div>
-                <div class="meta-row"><span>Format:</span><strong>Recital + Viva Voce</strong></div>
-              </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="scsm-diploma">View Syllabus &rarr;</button>
-            </div>
-          </div>
-
-          <!-- 4. Pensijilan TAKSIR Vokal -->
-          <div class="glass-panel program-card" data-category="vocal certification">
-            <span class="program-card-badge">Vocal Assessment Standard</span>
-            <div class="program-card-img">
-              <img src="taksir.png" alt="Pensijilan TAKSIR Vokal">
-            </div>
-            <div class="program-card-body">
-              <h3 class="program-title">Pensijilan TAKSIR Vokal</h3>
-              <p class="program-snippet">
-                Tatacara Pentaksiran Seni Persembahan (TAKSIR Vokal) is Oongisvoce's standardized vocal diagnostic and adjudication framework. Designed to benchmark singing competency, register transitions, vocal health, and objective scoring standards for contestants, coaches, and judges.
-              </p>
-              <div class="program-meta-list">
-                <div class="meta-row"><span>Framework:</span><strong>TAKSIR Level 1, 2 &amp; Adjudicator</strong></div>
-                <div class="meta-row"><span>Target:</span><strong>Singers, Coaches &amp; Judges</strong></div>
-                <div class="meta-row"><span>Format:</span><strong>Intensive Workshops &amp; Practicum</strong></div>
-              </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="taksir-vokal">View Syllabus &rarr;</button>
-            </div>
-          </div>
-
-          <!-- 5. The OV Singers Choir -->
-          <div class="glass-panel program-card" data-category="choral">
-            <span class="program-card-badge">Performing Choir</span>
-            <div class="program-card-img">
-              <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=600&auto=format&fit=crop&q=80" alt="The OV Singers">
-            </div>
-            <div class="program-card-body">
-              <h3 class="program-title">The OV Singers Performing Choir</h3>
-              <p class="program-snippet">
-                Sabah's premier community choir (ages 15–50). Rehearses rich Sabahan indigenous choral harmonies, polyphonic sacred literature, and contemporary stage arrangements.
-              </p>
-              <div class="program-meta-list">
-                <div class="meta-row"><span>Audition:</span><strong>Seasonal Intake</strong></div>
-                <div class="meta-row"><span>Ages:</span><strong>15 to 50 Years</strong></div>
-                <div class="meta-row"><span>Stages:</span><strong>State &amp; International</strong></div>
-              </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="ov-singers">View Details &rarr;</button>
-            </div>
-          </div>
-
-          <!-- 6. 1-on-1 Masterclass -->
-          <div class="glass-panel program-card" data-category="vocal">
-            <span class="program-card-badge">1-on-1 Masterclass</span>
-            <div class="program-card-img">
-              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=80" alt="Private Vocal Masterclass">
-            </div>
-            <div class="program-card-body">
-              <h3 class="program-title">Private Vocal Artistry Masterclass</h3>
-              <p class="program-snippet">
-                Individualized vocal diagnostics to develop natural resonance, expand vocal range, smooth register breaks, and build lasting vocal health.
-              </p>
-              <div class="program-meta-list">
-                <div class="meta-row"><span>Schedule:</span><strong>Weekly 45 / 60 Mins</strong></div>
-                <div class="meta-row"><span>Mode:</span><strong>In-Studio or Hybrid Online</strong></div>
-                <div class="meta-row"><span>Target:</span><strong>Beginner to Concert Level</strong></div>
-              </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="private-vocal">View Syllabus &rarr;</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         MEDIA & YOUTUBE VIDEO SHOWCASE PLAYER
-         ======================================================================== -->
-    <section id="media" class="section-padding" style="background: rgba(14, 14, 18, 0.45);">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Performances &amp; Broadcasts</div>
-          <h2 class="section-title">Video Previews &amp; <span class="text-gold-gradient">Concert Moments</span></h2>
-          <p class="section-subtitle">
-            Watch live recordings from The OV Singers, our choral festivals, and student masterclass recitals.
-          </p>
-        </div>
-
-        <!-- YouTube Video Showcase Player (Synced with Track 1) -->
-        <div class="yt-player-box">
-          <div class="yt-iframe-wrap">
-            <iframe id="youtubePlayer" 
-                    src="https://www.youtube-nocookie.com/embed/VrCXnYAmA3E?rel=0" 
-                    title="Oongisvoce Video Preview" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-            </iframe>
-          </div>
-
-          <div style="margin-top: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-            <div>
-              <span class="section-tag" style="margin-bottom: 2px;">Selected Performance</span>
-              <h3 id="currentVideoTitle" style="font-size: 1.25rem; color: #fff;">Yang Sedang-Sedang Saja Medley (Live Concert Showcase)</h3>
-            </div>
-            <a id="watchOnYoutubeBtn" href="https://www.youtube.com/watch?v=VrCXnYAmA3E" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm">
-              Watch on YouTube &nearr;
-            </a>
-          </div>
-
-          <!-- Video Playlist Selectors -->
-          <div class="yt-playlist-bar">
-            <!-- Video 1 -->
-            <div class="yt-playlist-item active" data-videoid="VrCXnYAmA3E" data-title="Yang Sedang-Sedang Saja Medley (Live Concert Showcase)">
-              <span class="yt-track-title">1. Yang Sedang-Sedang Saja Medley</span>
-              <span class="yt-track-desc">The OV Singers • Live Performance</span>
-            </div>
-            <!-- Video 2 -->
-            <div class="yt-playlist-item" data-videoid="O1SxwSCsVKI" data-title="Kanou Hiti (Vocal Student Showcase)">
-              <span class="yt-track-title">2. Kanou Hiti • Roseline Liaw</span>
-              <span class="yt-track-desc">Single Recording Project</span>
-            </div>
-            <!-- Video 3 -->
-            <div class="yt-playlist-item" data-videoid="sh4DxaoP_Q0" data-title="Longon om Longon (MV Showcase)">
-              <span class="yt-track-title">3. Longon om Longon • Nech</span>
-              <span class="yt-track-desc">Vocal Student Project</span>
-            </div>
-            <!-- Video 4 -->
-            <div class="yt-playlist-item" data-videoid="DYF8maA8Udk" data-title="Raati Piupusan (Student-Teacher MV Project)">
-              <span class="yt-track-title">4. Raati Piupusan • Celistha</span>
-              <span class="yt-track-desc">Our teacher's composition</span>
-            </div>
-          </div>
-
-          <!-- DEDICATED YOUTUBE PLAYLIST HERO BANNER -->
-          <a href="https://youtube.com/playlist?list=PLGr3A68hcyqR68kAi37ythDJctiev8JAr&si=ktuz1CYNTh6xRnho" 
-             target="_blank" 
-             rel="noopener noreferrer" 
-             class="yt-playlist-banner" 
-             aria-label="Explore Full YouTube Concert Playlist">
-            <div class="playlist-banner-left">
-              <div class="playlist-icon-disc">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="21" y1="15" x2="9" y2="15"></line>
-                  <line x1="21" y1="9" x2="9" y2="9"></line>
-                  <line x1="21" y1="3" x2="9" y2="3"></line>
-                  <line x1="21" y1="21" x2="9" y2="21"></line>
-                  <polygon points="3 8 7 12 3 16 3 8" fill="currentColor"></polygon>
-                </svg>
+        <div class="impact-grid">
+          <!-- Pillar 1 -->
+          <article class="glass-panel impact-card">
+            <div class="impact-top">
+              <div class="impact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               </div>
               <div>
-                <span class="playlist-banner-title">Explore Our Projects with Students</span>
-                <span class="playlist-banner-sub">Official YouTube Playlist • The Oongisvoce Academy of Music Archive</span>
+                <span class="impact-kicker">Pillar 01 &bull; International Standards</span>
+                <h3 class="impact-title">Global Examiners Brought Directly to Penampang</h3>
               </div>
             </div>
-            <div class="btn btn-gold btn-sm" style="flex-shrink: 0; pointer-events: none;">
-              <span>Open YouTube Playlist &nearr;</span>
-            </div>
-          </a>
+            <p>
+              Sabahan musicians no longer need to travel overseas for globally respected qualifications. Alongside a rich record with the Australian Guild of Music Education (AGME) and Trinity College London, OVAM serves as the premier examination hub for <strong>St. Cecilia School of Music (SCSM) International</strong>.
+            </p>
+            <ul class="impact-list">
+              <li><strong>Visiting World Adjudicators:</strong> Hosted SCSM Director Matthews S. Tyson, Oxford-trained Dennis Kiddy, M.Mus (Oxon), and Elena Andrews directly in Penampang.</li>
+              <li><strong>2024–2026 Exam Surge (322+ Certified):</strong> Certified <strong>145 achievers</strong> in the August 2024 cohort (SCSM Awards 2025) followed by <strong>177 candidates</strong> in SCSM Awards 2026 (featured on <em>MalaysiaAktif</em>), including <strong>44 perfect 100% scores</strong> and <strong>94 Higher Distinctions</strong>.</li>
+              <li><strong>Complete Pathway:</strong> Preliminary through Grade 8, Recital Certificates, and Professional Diplomas across voice, piano, keyboard, guitar, violin, drums, theory, and ensemble.</li>
+            </ul>
+          </article>
 
+          <!-- Pillar 2 -->
+          <article class="glass-panel impact-card">
+            <div class="impact-top">
+              <div class="impact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              </div>
+              <div>
+                <span class="impact-kicker">Pillar 02 &bull; Cultural Sovereignty</span>
+                <h3 class="impact-title">Borneo's Indigenous Languages on the Global Exam Stage</h3>
+              </div>
+            </div>
+            <p>
+              True cultural preservation demands global respect, not just nostalgia. OVAM championed a historic breakthrough in Malaysian music assessment by elevating Sabahan indigenous music into international academic evaluation.
+            </p>
+            <ul class="impact-list">
+              <li><strong>Global Indigenous Assessment:</strong> Contemporary ethnic repertoire in <strong>Kadazandusun, Murut, and Bajau</strong> is now formally assessed through the SCSM International curriculum.</li>
+              <li><strong>Published Sheet Music:</strong> Original SATB choral works and Nusantara folk arrangements (<em>Kampungku</em>, <em>Ulek Mali Pulang</em>) published internationally via Musicsea.com.</li>
+              <li><strong>Original Discography:</strong> Over 30 original songs composed and released globally across YouTube, iTunes, Amazon Music, and Deezer, including <em>Tomoimo Zou Id Dabping Nu</em>, <em>Kinongoo No</em>, <em>Rasam</em>, <em>Tungkus di Odu Aki</em>, and <em>Kinabalu Kebanggaanku</em>.</li>
+            </ul>
+          </article>
+
+          <!-- Pillar 3 -->
+          <article class="glass-panel impact-card">
+            <div class="impact-top">
+              <div class="impact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <span class="impact-kicker">Pillar 03 &bull; Choral Leadership</span>
+                <h3 class="impact-title">Architects of Sabah's Modern Choral Dynasty</h3>
+              </div>
+            </div>
+            <p>
+              Starting with <em>The 1st Sabah Choir Festival</em> in 2015, co-organised with seven institutional partners, OVAM transformed choral singing in Penampang into a disciplined, medal-winning movement.
+            </p>
+            <ul class="impact-list">
+              <li><strong>The OV Singers (Back-to-Back 100% SCSM Choral):</strong> Active since 2015 (debuting with <em>Le Debut: Enchanting Choral Evening</em> in 2016) and celebrating 10 years at Kaamatan 2025. Achieved consecutive perfect <strong>100% Higher Distinctions</strong> in both <strong>SCSM Grade 5 Choral (27 singers, 2024)</strong> and <strong>SCSM Grade 6 Choral (24 singers, 2025/2026)</strong>, performing bespoke SATB arrangements of <em>Cintamu</em>, <em>Have You Ever</em>, <em>First Love</em>, and <em>Yang Penting Seratus Persen Medley</em>. International laurels include Gold &amp; Silver Diplomas at MCE KLPAC (2024), two Silver Class-A Diplomas at MCE (2018), and Gold Medals at Sandakan IMF (2022 &amp; 2023).</li>
+              <li><strong>The Beautyza Chorus (SK Babagon) &amp; Youth Ensembles:</strong> Guided <strong>The Beautyza Chorus</strong> (with SK Babagon teachers Christina Kuain, Christine Pamela Lontow, Asmawati Yassin &amp; Veronica Edmund) to <strong>96% Higher Distinction in SCSM Grade 2 Choral (43 singers, 2024)</strong> and <strong>Higher Distinction in SCSM Grade 3 Choral (35 singers, 2025/2026)</strong> with repertoire spanning <em>Bagaikan Sakti</em>, <em>Believe</em>, <em>Jong Jong Inai</em>, and <em>Lenggang Kangkung</em>, alongside PPD Champion (2023), MOE National Finals 4th Runner-Up, Sandakan IMF Gold (2024), and MCE KLPAC Silver Diploma (2024). Earlier youth legacy includes <strong>iGenVE (SMK DPM)</strong> (State Champion 2021; ASWARA KL Silver Class-A &amp; Best Costume 2019).</li>
+            </ul>
+          </article>
+
+          <!-- Pillar 4 -->
+          <article class="glass-panel impact-card">
+            <div class="impact-top">
+              <div class="impact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="10" width="18" height="11" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/><line x1="12" y1="14" x2="12" y2="17"/></svg>
+              </div>
+              <div>
+                <span class="impact-kicker">Pillar 04 &bull; Public Sector Trust</span>
+                <h3 class="impact-title">Trusted by Sabah's Highest State Institutions</h3>
+              </div>
+            </div>
+            <p>
+              Music builds morale, civic pride, and workplace wellbeing. OVAM leadership is the trusted choral director and vocal consultant behind Sabah's most prominent government and corporate choirs.
+            </p>
+            <ul class="impact-list">
+              <li><strong>Swara Jauhari (Sabah Ministry of Finance):</strong> Guided to 1st Runner-Up at <em>Simfoni Integriti 2025</em> and five state-level milestones in 2026, including Sabah Day at Dataran Bandaraya (170+ contingents), Malaysia Day at SICC attended by the Governor, KITA 2026 officiated by the Chief Minister (2,500+ participants, featuring a sign-language Integrity Song), and a live national broadcast on <strong>RTM TV1 (<em>Kami Bah Ini</em>)</strong>.</li>
+              <li><strong>Proven Institutional Champions:</strong> Past champions include Pejabat Hal Ehwal Dalam Negeri &amp; Penyelidikan (Champion 2024), Saham Sabah Berhad (30th Anniversary Gala), LHDN Kota Kinabalu (Champion 2018), Kolej Sains Kesihatan Bersekutu Sabah (National Champions 2016 &amp; 2018), Penampang Health Office &amp; MESRA Hospital, and the Governor's Official Birthday Tea Reception at Sutera Harbour.</li>
+            </ul>
+          </article>
+
+          <!-- Pillar 5 -->
+          <article class="glass-panel impact-card">
+            <div class="impact-top">
+              <div class="impact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div>
+                <span class="impact-kicker">Pillar 05 &bull; Community Upliftment</span>
+                <h3 class="impact-title">Raising Standards Through Festivals &amp; Pedagogy</h3>
+              </div>
+            </div>
+            <p>
+              OVAM invests directly back into Sabah's broader artistic community by creating major public stages and professionalizing vocal education and competition judging.
+            </p>
+            <ul class="impact-list">
+              <li><strong>Sabah All-State Vocal Festival (SASVF 2024):</strong> Backed by a <strong>RM30,000 MOTAC grant</strong> and officiated by the Sabah Cultural Board General Manager, welcoming 66 competitors across six categories and 600+ visitors with free public admission.</li>
+              <li><strong>Nocturnal Odyssey: A Choral Recital (2023):</strong> A flagship community recital at Dewan Huguan Siou Tuavon uniting 85+ choristers with Sabahan icons Clarice John Matha and Zackiddin Zachry.</li>
+              <li><strong>Professionalizing Adjudication:</strong> Pioneered <strong>TAKSIR Level 1</strong> singing jury calibration, sight-reading clinics, and academic vocal workshops at Universiti Malaysia Sabah (Faculty of Psychology &amp; Education).</li>
+            </ul>
+          </article>
+
+          <!-- Pillar 6 -->
+          <article class="glass-panel impact-card">
+            <div class="impact-top">
+              <div class="impact-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+              </div>
+              <div>
+                <span class="impact-kicker">Pillar 06 &bull; Public Proof (2014–2026)</span>
+                <h3 class="impact-title">A Transparent, 12-Year Living Digital Archive</h3>
+              </div>
+            </div>
+            <p>
+              Many music centres claim excellence; OVAM documents it openly for the world to hear. Across YouTube, Facebook, Instagram, and TikTok, twelve years of continuous output testify to our craft.
+            </p>
+            <ul class="impact-list">
+              <li><strong>Verified Video Testimony:</strong> Over 135 published YouTube performances spanning SCSM examination recordings, student music videos, gala award nights, and international choir festivals.</li>
+              <li><strong>Viral Community Reach:</strong> Student showcase performances reaching over <strong>172,000+ organic views</strong>, letting prospective families hear real student growth before booking their first lesson.</li>
+              <li><strong>Multi-Platform Presence:</strong> Active artistic storytelling across <strong>@oongisvocemusic</strong> on YouTube, Facebook, Instagram, and TikTok since 2014.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ========================================================================
-         THE OV FACULTY SECTION (WRAPPED IN SECTION + CONTAINER + LINK TO ABOUT.HTML)
-         ======================================================================== -->
-    <section id="faculty" class="section-padding">
+    <!-- ======================================================================
+         SECTION 5 (MIDNIGHT BLUE): THE OVAM CHRONICLE (2014–2026)
+         ====================================================================== -->
+    <section id="chronicle" class="section-padding section-midnight">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">The OV Faculty • SCSM Certified</div>
-          <h2 class="section-title">Academy Leadership &amp; <span class="text-gold-gradient">Certified Educators</span></h2>
+          <span class="section-tag">Institutional Heritage</span>
+          <h2 class="section-title">Twelve Years of <span class="text-gold-gradient">Unbroken Momentum</span></h2>
           <p class="section-subtitle">
-            Guided by internationally accredited musicians, educators, and performers dedicated to cultivating vocal and choral excellence in Sabah since March 2014.
+            Every milestone from our founding studio in March 2014 to international choral laurels and globalizing Sabahan music in 2026.
+          </p>
+        </div>
+
+        <div class="timeline-filters" role="tablist" aria-label="Filter Chronicle by Era">
+          <button class="filter-btn active" data-era="all">All Years (2014–2026)</button>
+          <button class="filter-btn" data-era="foundation">Foundation Era (2014–2017)</button>
+          <button class="filter-btn" data-era="expansion">Expansion Era (2018–2022)</button>
+          <button class="filter-btn" data-era="landmark">Landmark Era (2023–2026)</button>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="glass-panel timeline-item" data-era="foundation">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2014</span>
+              <span class="timeline-title">The Foundation at Donggongon Point</span>
+            </div>
+            <p class="timeline-desc">Launched in March 2014 as <em>Oongisvoce Music Mansion</em> by co-founders Carrey Oliver and Elton Ciddy Yali, with Fifiana Christin Morie joining the foundational teaching team. First student cohort sits for Trinity College London and AGME international music examinations.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="foundation">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2015</span>
+              <span class="timeline-title">Igniting Sabah's Choral Movement</span>
+            </div>
+            <p class="timeline-desc">Founded flagship community choir <em>The OV Singers</em> and produced <em>The 1st Sabah Choir Festival</em> at Dewan Pusat Kebudayaan Penampang alongside seven partner organisations, officiated by the Sabah Minister of Community Development. Ensembles achieve AGME Distinctions of 91% and 93%.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="foundation">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2016</span>
+              <span class="timeline-title">Multi-Discipline Expansion &amp; Diploma Honours</span>
+            </div>
+            <p class="timeline-desc">Staged <em>The OV Singers Concert (Le Debut: Enchanting Choral Evening)</em> and expanded into piano, violin, guitar, drums, and advanced ensemble training. Candidates earned AGME Level 6 and Level 7 Singing Ensemble Distinctions alongside a Professional Performance Diploma with Honours.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="foundation">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2017</span>
+              <span class="timeline-title">The SCSM International Era Begins</span>
+            </div>
+            <p class="timeline-desc">Appointed Malaysia coordination hub for St. Cecilia School of Music (Australia), staging the inaugural SCSM Awards. Launched the <em>Overnite Session</em> online broadcast series and directed musical showcases for the Governor of Sabah's Official Birthday Tea Reception at Sutera Harbour.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="expansion">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2018</span>
+              <span class="timeline-title">International Breakthrough at KLPAC</span>
+            </div>
+            <p class="timeline-desc"><em>The OV Singers</em> win two Silver Class-A Diplomas (Mixed Choir and Show Choir) at the 16th Malaysian Choral Eisteddfod at KLPAC among 83 choirs from nine countries. Hosted visiting SCSM adjudicator Elena Andrews and co-chaired a district choral concert with PPD Penampang.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="expansion">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2019</span>
+              <span class="timeline-title">University Training &amp; Oxford Adjudication</span>
+            </div>
+            <p class="timeline-desc">Delivered vocal pedagogy training for lecturers and students at Universiti Malaysia Sabah. High school ensemble <em>iGenVE (SMK DPM)</em> secures Silver Class-A Diploma and Best Costume at ASWARA's KL International Choir Competition. Hosted visiting examiner Dennis Kiddy, M.Mus (Oxon).</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="expansion">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2020–2021</span>
+              <span class="timeline-title">Institutionalization &amp; Digital Resilience</span>
+            </div>
+            <p class="timeline-desc">Formally registered <em>The OV Singers Club Sabah</em> with ROS and welcomed Elvin Mimming onto the academy team in February 2020. Transitioned seamlessly to video-assessed SCSM international exams adjudicated by Director Matthews S. Tyson while launching <em>Sight Music Now</em> and <em>iGenVE</em>'s State Championship win.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="expansion">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2022</span>
+              <span class="timeline-title">Sandakan Gold, TAKSIR &amp; Global Publishing</span>
+            </div>
+            <p class="timeline-desc"><em>The OV Singers</em> capture Gold at the 8th Sandakan International Music Festival. Launched <em>TAKSIR Level 1</em> vocal jury calibration workshops, published original choral sheet music internationally on Musicsea.com, and guided over 130 exam entries including multiple 100% scores.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="landmark">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2023</span>
+              <span class="timeline-title">Concert Grandeur &amp; National Youth Rise</span>
+            </div>
+            <p class="timeline-desc">Established <em>Oongisvoce Resource Management</em> and produced <em>Nocturnal Odyssey: A Choral Recital</em> at Dewan Huguan Siou Tuavon featuring Clarice John Matha and Zackiddin Zachry. Mentored <em>SK Babagon Children's Choir</em> to PPD Champion and MOE National Finals 4th Runner-Up in Terengganu.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="landmark">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2024</span>
+              <span class="timeline-title">MOTAC Grant &amp; KLPAC Gold Victory</span>
+            </div>
+            <p class="timeline-desc">Secured a RM30,000 MOTAC grant to launch the inaugural <em>Sabah All-State Vocal Festival</em> (600+ visitors). <em>The OV Singers</em> (Gold &amp; Silver Diplomas) and <em>The Beautyza Chorus</em> (Silver Diploma) triumphed at MCE KLPAC, while 145 August 2024 SCSM candidates (including 27 OV Singers at 100% Grade 5 and 43 Beautyza choristers at 96% Grade 2) earned international honors.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="landmark">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2025</span>
+              <span class="timeline-title">A Decade of Song &amp; State Recognition</span>
+            </div>
+            <p class="timeline-desc"><em>The OV Singers</em> celebrated their 10th anniversary with an acclaimed a cappella showcase at the Sabah State Harvest Festival. OVAM leadership coached <em>Swara Jauhari</em> (Sabah Ministry of Finance) to 1st Runner-Up in the <em>Simfoni Integriti</em> state choir competition.</p>
+          </div>
+
+          <div class="glass-panel timeline-item" data-era="landmark">
+            <span class="timeline-dot"></span>
+            <div class="timeline-header">
+              <span class="timeline-year">2026</span>
+              <span class="timeline-title">Globalizing Bornean Heritage &amp; National Broadcasts</span>
+            </div>
+            <p class="timeline-desc"><em>SCSM Awards 2026</em> certified 177 candidates (44 perfect 100% scores, 94 Higher Distinctions), pushing OVAM past 1,500+ lifetime exam achievers. <em>The OV Singers</em> scored a second consecutive 100% (Grade 6 Choral), <em>The Beautyza Chorus</em> earned Higher Distinction (Grade 3 Choral), and global SCSM assessment for Kadazandusun, Murut, and Bajau repertoire was spotlighted nationally alongside five state milestones for <em>Swara Jauhari</em>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 6 (GOLD): THE OV FACULTY (2027 SCSM-CERTIFIED LEADERSHIP)
+         ====================================================================== -->
+    <section id="faculty" class="section-padding section-gold">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">The OV Faculty &bull; 2027 Certified Team</span>
+          <h2 class="section-title">Led by Scholars, Artists &amp; <span class="text-midnight-accent">Certified Masters</span></h2>
+          <p class="section-subtitle">
+            Every core member of The OV Faculty holds verified international credentials through St. Cecilia School of Music (SCSM) and active leadership across Sabah's performing arts industry.
           </p>
         </div>
 
         <div class="faculty-grid">
-          <!-- 1. Carrey Oliver -->
-          <div class="glass-panel faculty-card">
+          <!-- 1. Elton Ciddy Yali -->
+          <article class="glass-panel faculty-card">
             <div class="faculty-photo">
-              <img src="klee2026b.png" alt="Carrey Oliver">
+              <img src="ciddy2026.png" alt="Elton Ciddy Yali, Principal of Oongisvoce Academy of Music">
+              <span class="faculty-tenure">Co-Leader Since March 2014</span>
             </div>
             <div class="faculty-info">
-              <span class="faculty-role">Artistic Director &amp; Conductor</span>
-              <h3 class="faculty-name">Carrey Oliver</h3>
+              <span class="faculty-role">Principal &amp; Senior Vocal Coach</span>
+              <h3 class="faculty-name">Elton Ciddy Yali</h3>
               <div class="faculty-credentials">
+                <span class="credential-pill">B.A. (Music) UMS</span>
+                <span class="credential-pill">L.Dip.SCSM</span>
+                <span class="credential-pill">Chief Adjudicator</span>
+                <span class="credential-pill">Composer &amp; Artist</span>
+              </div>
+              <p class="faculty-bio">
+                The daily heartbeat of OVAM's studio excellence, mentored in voice by South Korean specialist Hyang Hae Suk. Over more than a decade, he has personally coached over 700 vocalists across Sabah, including national television champions and Sugandoi winners. Composer of over 30 songs (including <em>Tomoimo Zou Id Dabping Nu</em>, <em>Kinongoo No</em>, and <em>Rasam</em>) and one of Sabah's most sought-after Chief Adjudicators for Sugandoi, Unduk Ngadau, and district education competitions.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2. Carrey Oliver (K. Lee) -->
+          <article class="glass-panel faculty-card">
+            <div class="faculty-photo">
+              <img src="klee2026b.png" alt="Carrey Oliver (K. Lee), Artistic Director and Conductor">
+              <span class="faculty-tenure">Co-Founder Since March 2014</span>
+            </div>
+            <div class="faculty-info">
+              <span class="faculty-role">Co-Founder, Artistic Director &amp; Conductor</span>
+              <h3 class="faculty-name">Carrey Oliver (K. Lee)</h3>
+              <div class="faculty-credentials">
+                <span class="credential-pill">PhD (Management)</span>
                 <span class="credential-pill">MBA (UK)</span>
-                <span class="credential-pill">F.Dip.SCSM (Fellow)</span>
-                <span class="credential-pill">F.Musicol.ASMC (Fellow)</span>
+                <span class="credential-pill">F.Dip.SCSM</span>
+                <span class="credential-pill">F.Musicol.ASMC</span>
+                <span class="credential-pill">DKM L4</span>
                 <span class="credential-pill">SCSM Malaysia Coordinator</span>
               </div>
               <p class="faculty-bio">
-                Fellow of the St. Cecilia School of Music (Australia) and Australian Society of Musicology &amp; Composition. Founder of The OV Singers, vocal pedagogue over 20 years, academic scholar, and a singer-songwriter.
+                With over 20 years of teaching, conducting, and festival direction, Carrey Oliver unites executive strategic rigour with conservatory-grade artistry. A Certified HRDC Trainer and Malaysia Coordinator for SCSM International, he trained under global masters including Mark Anthony Carpio (Philippine Madrigal Singers), Stefan Holmstrom (Opera Scholars UK), and Phoon Sook Peng. Founder of the Sabah All-State Vocal Festival, Conductor of The OV Singers, and Conductor/Arranger for the Sabah Ministry of Finance choir.
               </p>
             </div>
-          </div>
-
-          <!-- 2. Elton Ciddy Yali -->
-          <div class="glass-panel faculty-card">
-            <div class="faculty-photo">
-              <img src="ciddy2026.png" alt="Elton Ciddy Yali">
-            </div>
-            <div class="faculty-info">
-              <span class="faculty-role">Principal</span>
-              <h3 class="faculty-name">Elton Ciddy Yali</h3>
-              <div class="faculty-credentials">
-                <span class="credential-pill">B.A. (Music)</span>
-                <span class="credential-pill">L.Dip.SCSM</span>
-                <span class="credential-pill">Senior Music Consultant</span>
-                <span class="credential-pill">Singer-Songwriter</span>
-              </div>
-              <p class="faculty-bio">
-                Principal of Oongisvoce Academy of Music. Directs academic operations, curriculum standard compliance, candidate registrations, and student advancement pathways across Sabah.
-              </p>
-            </div>
-          </div>
+          </article>
 
           <!-- 3. Fifiana Christin Morie -->
-          <div class="glass-panel faculty-card">
+          <article class="glass-panel faculty-card">
             <div class="faculty-photo">
-              <img src="fifianacmorie.png" alt="Fifiana Christin Morie">
+              <img src="fifianacmorie.png" alt="Fifiana Christin Morie, Senior Vocal Educator">
+              <span class="faculty-tenure">Faculty Since 2014</span>
             </div>
             <div class="faculty-info">
-              <span class="faculty-role">Voice and Piano Teacher</span>
+              <span class="faculty-role">Senior Vocal &amp; Piano Educator</span>
               <h3 class="faculty-name">Fifiana Christin Morie</h3>
               <div class="faculty-credentials">
-                <span class="credential-pill">M.A. (Ethnomusicology)</span>
-                <span class="credential-pill">Grade 8 SCSM</span>
+                <span class="credential-pill">M.A. Ethnomusicology</span>
+                <span class="credential-pill">SCSM Grade 8 (96%)</span>
                 <span class="credential-pill">Senior Music Consultant</span>
-                <span class="credential-pill">Singer/Artist</span>
+                <span class="credential-pill">Soprano</span>
               </div>
               <p class="faculty-bio">
-                Specializes in diagnostic breath control, singing development, and performance coaching. Prepares candidates for SCSM graded certifications and solo masterclasses.
+                An anchor of OVAM since its founding year, Fifiana merges deep Bornean cultural scholarship with commanding vocal artistry. Holding a Master's degree in Ethnomusicology supervised by Prof. Jacqueline Pugh Kitingan on ancient Rungus ceremonial music, she trained under Phoon Sook Peng, Hyang Hae Suk, and Carrey Oliver. Lead Soprano with The OV Singers, Sandakan International Music Festival Gold (Pop) and Silver (Classical) medalist, and Sugandoi Sipitang &amp; Banggi Champion.
               </p>
             </div>
-          </div>
+          </article>
 
           <!-- 4. Elvin Mimming -->
-          <div class="glass-panel faculty-card">
+          <article class="glass-panel faculty-card">
             <div class="faculty-photo">
-              <img src="elvinmimming.png" alt="Elvin Mimming">
+              <img src="elvinmimming.png" alt="Elvin Mimming, Operations, Vocal Educator and Artist">
+              <span class="faculty-tenure">Team Member Since Feb 2020</span>
             </div>
             <div class="faculty-info">
-              <span class="faculty-role">Administrative</span>
+              <span class="faculty-role">Operations, Vocal Educator &amp; Chief Liaison</span>
               <h3 class="faculty-name">Elvin Mimming</h3>
               <div class="faculty-credentials">
-                <span class="credential-pill">Grade 8 SCSM Vocal (100%)</span>
+                <span class="credential-pill">SCSM Grade 8 Vocal (100%)</span>
                 <span class="credential-pill">SCSM Theory Certified</span>
-                <span class="credential-pill">Singer/Artist</span>
+                <span class="credential-pill">TAKSIR Level 1</span>
+                <span class="credential-pill">Recording Artist</span>
               </div>
               <p class="faculty-bio">
-                Manages day-to-day academy operations, assisting student consultations, and scheduling. As an active recording artist and SCSM Grade 8 Vocal (100% Higher Distinction) achiever, he brings a deep understanding of student and artist needs to the front office.
+                Living proof of the OVAM pathway, Elvin trained under Principal Elton Ciddy to achieve back-to-back perfect 100% Higher Distinction scores in SCSM Grade 7 and Grade 8 Vocal while steering front-office operations, scheduling, and student mentorship. Known across Sabah for his singles <em>Ngaran Nu Pirait-rait</em> and <em>Tupusnu Au Nokoromut</em>, he is a two-time Gold Medalist at the Sandakan International Music Festival (2023 &amp; 2024), JKNS 2024 Champion, Bintang Remaja RTM Sabah Finalist, and Chief Liaison Officer of The OV Singers Club Sabah.
               </p>
             </div>
-          </div>
+          </article>
         </div>
 
-        <div style="text-align: center; margin-top: 38px;">
-          <a href="about.html" class="btn btn-outline-gold">
-            <span>Explore Our Full Story, Legacy &amp; Achievements &rarr;</span>
-          </a>
+        <div class="heritage-note">
+          <p>
+            <strong>Heritage &amp; Gratitude:</strong> Oongisvoce Academy of Music also honours the dedicated instrumental educators, piano and string teachers, accompanists, and guest clinicians whose craftsmanship and passion enriched our multi-disciplinary classrooms across earlier chapters since March 2014.
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- ========================================================================
-         CONTACT & ENROLLMENT (ANTI-BOT WHATSAPP BUTTON & FORM)
-         ======================================================================== -->
-    <section id="contact" class="section-padding" style="background: rgba(14, 14, 18, 0.45);">
+    <!-- ======================================================================
+         SECTION 7 (MIDNIGHT BLUE): ALUMNI HALL OF DISTINCTION & TESTIMONIALS
+         ====================================================================== -->
+    <section id="alumni" class="section-padding section-midnight">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Enrollment &amp; Inquiries</div>
-          <h2 class="section-title">Begin Your <span class="text-gold-gradient">Musical Journey</span></h2>
+          <span class="section-tag">Alumni &amp; Community Footprint</span>
+          <h2 class="section-title">Where Sabah's Stars &amp; <span class="text-gold-gradient">Rising Voices Are Forged</span></h2>
           <p class="section-subtitle">
-            Let us know your musical goals. Submit the form below to initiate an enrollment consultation.
+            The truest measure of any conservatory is what its students achieve on stage, on air, and in life. Across national television, recording studios, and state halls, OVAM alumni carry the discipline forged inside Donggongon Point.
           </p>
         </div>
 
-        <div class="contact-grid">
-          <!-- Form -->
-          <div class="glass-panel contact-form-card">
-            <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Enrollment Consultation</h3>
-            <p style="font-size: 0.88rem; margin-bottom: 22px;">Fill in your details below. Your submission routes straight to admissions via WhatsApp.</p>
-
-            <form id="contactForm">
-              <div class="form-group-grid">
-                <div class="form-group">
-                  <label class="form-label" for="contactName">Full Name *</label>
-                  <input type="text" id="contactName" class="form-control" placeholder="e.g. Rachel Bryan" required>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="contactPhone">Contact No. / WhatsApp *</label>
-                  <input type="tel" id="contactPhone" class="form-control" placeholder="e.g. +6012-345 6789" required>
-                </div>
-              </div>
-
-              <div class="form-group-grid">
-                <div class="form-group">
-                  <label class="form-label" for="contactEmail">Email Address *</label>
-                  <input type="email" id="contactEmail" class="form-control" placeholder="e.g. name@example.com" required>
-                </div>
-                <div class="form-group">
-                  <label class="form-label" for="contactProgram">Program of Interest *</label>
-                  <select id="contactProgram" class="form-control">
-                    <option value="Music Lessons (Piano, Vocal, Guitar, Violin, Theory)">Music Lessons (Piano, Vocal, Guitar, Violin, Theory)</option>
-                    <option value="SCSM Graded Exams (Grades 1–8)">SCSM Graded Exams (Grades 1–8)</option>
-                    <option value="SCSM Professional Diplomas (DipSCSM, LSCSM, FSCSM)">SCSM Professional Diplomas (DipSCSM, LSCSM, FSCSM)</option>
-                    <option value="Pensijilan TAKSIR Vokal">Pensijilan TAKSIR Vokal (Standardized Assessment)</option>
-                    <option value="The OV Singers Choir Audition">The OV Singers Choir Audition</option>
-                    <option value="Private Vocal Coaching (1-on-1)">Private Vocal Coaching (1-on-1)</option>
-                    <option value="Piano & Modern Keyboard">Piano &amp; Modern Keyboard</option>
-                    <option value="Guitar & Strings">Guitar &amp; Strings</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="contactMessage">Musical Aspiration / Message</label>
-                <textarea id="contactMessage" class="form-control" placeholder="Describe your experience level or target examination timelines..."></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-gold" style="width: 100%;">
-                <span>Submit &amp; Send via WhatsApp</span>
-              </button>
-            </form>
+        <div class="alumni-grid">
+          <div class="glass-panel alumni-card">
+            <h3>National &amp; State Champions</h3>
+            <ul class="alumni-list">
+              <li><strong>Eiffel Paul Pailus</strong>Champion, Astro Ceria Megastar Ministar (2019)</li>
+              <li><strong>Dabra Sia</strong>Champion, Sugandoi Negeri Sabah (2019) &amp; Recording Artist</li>
+              <li><strong>Norzizi Safira Iddy</strong>Johan Sugandoi Penampang (2023), Membakut (2022), MSU Hotstar Malaysia (2021) &amp; 100% SCSM Grade 4</li>
+              <li><strong>Myra Eve Fernandez</strong>100% Higher Distinction SCSM Grade 3 (2026) &amp; PPD Penampang Representative to GENTA Suara Generasi MADANI 2026</li>
+            </ul>
           </div>
 
-          <!-- Studio Info -->
-          <div class="glass-panel studio-info-card">
-            <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Studio Location &amp; Contact</h3>
-            <p style="font-size: 0.88rem; margin-bottom: 22px;">Reach our admissions and faculty coordinators directly.</p>
+          <div class="glass-panel alumni-card">
+            <h3>Sabahan &amp; Malaysian Artists</h3>
+            <ul class="alumni-list">
+              <li><strong>Aswan Anwar</strong>Kuala Lumpur Recording Artist &amp; AGME Vocal Distinction Achiever</li>
+              <li><strong>Hilidia Kalidin</strong>Sabahan Recording Artist &amp; 100% SCSM Grade 7 Achiever</li>
+              <li><strong>Clarice F.E. Sipanul</strong>Kadazan Recording Artist, SCSM Recitalist &amp; OV Singers Soprano</li>
+              <li><strong>Fabian William, Suateh Somoi &amp; Lydia Kalidin</strong>Celebrated Sabah performers, composers &amp; SCSM certified vocalists</li>
+            </ul>
+          </div>
 
-            <div class="info-item">
-              <div class="info-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div class="info-details">
-                <h5>Academy Address</h5>
-                <p>
-                  Lot 6/7, 2nd Floor, Donggongon Point,<br>
-                  89500 Penampang, Sabah, Malaysia.
-                </p>
-              </div>
-            </div>
+          <div class="glass-panel alumni-card">
+            <h3>Next-Generation Youth Talents</h3>
+            <ul class="alumni-list">
+              <li><strong>Shawnia Welona Jerry</strong>Bintang Kecil RTM Finalist, JPN Sabah Champion &amp; SCSM Grade 7 Vocalist</li>
+              <li><strong>Edmond Mimming</strong>100% SCSM Grade 4 Vocal, PERTISA Merdeka Voice Champion &amp; Recording Artist</li>
+              <li><strong>Ivan Ian Benerventure</strong>PERTISA Merdeka Champion, Youth Recording Artist &amp; SCSM Grade 5 Vocalist</li>
+              <li><strong>1,500+ Graded Achievers</strong>Young pianists, guitarists, violinists, choristers &amp; vocalists certified globally since 2014</li>
+            </ul>
+          </div>
+        </div>
 
-            <div class="info-item">
-              <div class="info-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div class="info-details">
-                <h5>Direct Email</h5>
-                <p>
-                  <a href="mailto:oongisvoce@gmail.com">oongisvoce@gmail.com</a>
-                </p>
-              </div>
+        <!-- Testimonials -->
+        <div class="testimonials-grid">
+          <blockquote class="glass-panel quote-card">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p class="quote-text">Oongisvoce Academy has been my musical sanctuary. It has nurtured my talent, provided a supportive community, and instilled in me the importance of collaboration and musical excellence.</p>
             </div>
+            <div class="quote-author">
+              <span class="quote-name">Ivan Ian Benerventure</span>
+              <span class="quote-role">Youth Recording Artist &amp; Tenor, The OV Singers</span>
+            </div>
+          </blockquote>
 
-            <div class="info-item">
-              <div class="info-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              </div>
-              <div class="info-details">
-                <h5>Consultation Hours</h5>
-                <p>
-                  Tues – Sun: 12:30 PM – 9:30 PM<br>
-                  Mon: Off day
-                </p>
-              </div>
+          <blockquote class="glass-panel quote-card">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p class="quote-text">Our performance is a celebration of talent, unity in diversity, and the power of music that has enriched my life as an artist.</p>
             </div>
+            <div class="quote-author">
+              <span class="quote-name">Clarice F.E. Sipanul</span>
+              <span class="quote-role">Kadazan Recording Artist &amp; Soprano, The OV Singers</span>
+            </div>
+          </blockquote>
 
-            <!-- Bot-Protected WhatsApp Direct Button (No phone number in HTML markup) -->
-            <div class="whatsapp-card">
-              <div>
-                <h5 style="color: #4efa90; margin-bottom: 2px;">Chat on WhatsApp</h5>
-                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-bottom: 0;">Instant inquiries with our admissions team</p>
-              </div>
-              <button type="button" id="whatsappDirectBtn" class="btn btn-whatsapp btn-sm" aria-label="Open WhatsApp chat with Oongisvoce Admissions">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
-                </svg>
-                <span>Message Admissions</span>
-              </button>
+          <blockquote class="glass-panel quote-card">
+            <div>
+              <div class="quote-mark">&ldquo;</div>
+              <p class="quote-text">Sharing the stage with such talented individuals has pushed me to become a better musician and fostered lifelong friendships.</p>
             </div>
+            <div class="quote-author">
+              <span class="quote-name">Jairah Marcus</span>
+              <span class="quote-role">Educator &amp; Alto, The OV Singers</span>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 8 (GOLD): CLOSING INVITATION & DIGITAL ARCHIVE
+         ====================================================================== -->
+    <section class="section-padding section-gold">
+      <div class="container">
+        <div class="cta-box">
+          <span class="section-tag">Welcome to Your Musical Alma Mater</span>
+          <h2 class="section-title" style="max-width: 720px; margin: 0 auto 14px auto;">
+            Your Voice Deserves an <span class="text-gold-gradient">Institution Worthy of It.</span>
+          </h2>
+          <p class="section-subtitle" style="max-width: 680px; margin: 0 auto;">
+            At Oongisvoce Academy of Music, your voice is not merely heard. It is refined, certified, and built to endure.
+          </p>
+
+          <div class="cta-audiences">
+            <div class="cta-audience-card">
+              <h4>For New Learners &amp; Parents</h4>
+              <p>Step into a structured, SCSM-certified studio where every voice is guided with care, science, and international benchmarks from day one.</p>
+            </div>
+            <div class="cta-audience-card">
+              <h4>For Alumni &amp; Returning Students</h4>
+              <p>Welcome home. Every stage we have conquered from Donggongon Point to KLPAC carries the harmony you helped build.</p>
+            </div>
+            <div class="cta-audience-card">
+              <h4>For Schools &amp; Public Agencies</h4>
+              <p>Partner with Sabah's proven choral conductors, festival producers, and HRDC-certified arts educators for your next ensemble or event.</p>
+            </div>
+          </div>
+
+          <div class="cta-buttons">
+            <a href="index.html#contact" class="btn btn-gold">Book a Consultation</a>
+            <a href="index.html#programs" class="btn btn-outline-gold">Explore Programmes &amp; SCSM</a>
+            <button type="button" id="whatsappAboutBtn" class="btn btn-whatsapp" aria-label="Chat with Oongisvoce Admissions on WhatsApp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span>Message Admissions</span>
+            </button>
+          </div>
+
+          <div class="social-strip">
+            <span>Explore our 12-year archive (2014–2026):</span>
+            <a href="https://youtube.com/playlist?list=PLGr3A68hcyqR68kAi37ythDJctiev8JAr" target="_blank" rel="noopener noreferrer" class="social-chip">YouTube Playlist &nearr;</a>
+            <a href="https://www.facebook.com/oongisvocemusic" target="_blank" rel="noopener noreferrer" class="social-chip">Facebook &nearr;</a>
+            <a href="https://www.instagram.com/oongisvocemusic" target="_blank" rel="noopener noreferrer" class="social-chip">Instagram &nearr;</a>
+            <a href="https://www.tiktok.com/@oongisvocemusic" target="_blank" rel="noopener noreferrer" class="social-chip">TikTok &nearr;</a>
           </div>
         </div>
       </div>
     </section>
+
   </main>
 
   <!-- ========================================================================
-       FOOTER
+       FOOTER (DEEP MIDNIGHT BLUE)
        ======================================================================== -->
   <footer class="site-footer">
     <div class="container">
@@ -1423,29 +1819,29 @@
             </div>
           </div>
           <p style="font-size: 0.84rem; line-height: 1.65;">
-            Since 2014, our teaching consultants have guided more than 1,500 international music exam achievers from Grade 1 to Grade 8, and Diploma conferments.
+            Since March 2014, our teaching consultants have mentored over 1,800 learners and guided more than 1,500 candidates through international music examinations from Preliminary to Grade 8 and Diploma conferments.
           </p>
         </div>
 
         <div>
           <h4 class="footer-heading">Quick Links</h4>
           <ul class="footer-links">
-            <li><a href="#home" class="footer-link">Home Overview</a></li>
-            <li><a href="about.html" class="footer-link">About Academy</a></li>
-            <li><a href="#programs" class="footer-link">SCSM Certification</a></li>
-            <li><a href="#programs" class="footer-link">OVEC Choral Program</a></li>
-            <li><a href="#contact" class="footer-link">Enrollment &amp; Contact</a></li>
+            <li><a href="index.html#home" class="footer-link">Home Overview</a></li>
+            <li><a href="about.html" class="footer-link" style="color: var(--gold-light);">About Academy</a></li>
+            <li><a href="index.html#programs" class="footer-link">SCSM Certification</a></li>
+            <li><a href="index.html#media" class="footer-link">Media &amp; Previews</a></li>
+            <li><a href="index.html#contact" class="footer-link">Enrollment &amp; Contact</a></li>
           </ul>
         </div>
 
         <div>
           <h4 class="footer-heading">Disciplines</h4>
           <ul class="footer-links">
-            <li><a href="#programs" class="footer-link">Vocal Pedagogy</a></li>
-            <li><a href="#programs" class="footer-link">Piano &amp; Keyboard</a></li>
-            <li><a href="#programs" class="footer-link">Choral Ensemble</a></li>
-            <li><a href="#programs" class="footer-link">TAKSIR Vokal</a></li>
-            <li><a href="#programs" class="footer-link">SCSM Diplomas</a></li>
+            <li><a href="index.html#programs" class="footer-link">Vocal Pedagogy</a></li>
+            <li><a href="index.html#programs" class="footer-link">Piano &amp; Keyboard</a></li>
+            <li><a href="index.html#programs" class="footer-link">Choral Ensemble</a></li>
+            <li><a href="index.html#programs" class="footer-link">TAKSIR Vokal</a></li>
+            <li><a href="index.html#programs" class="footer-link">SCSM Diplomas</a></li>
           </ul>
         </div>
 
@@ -1456,61 +1852,36 @@
             89500 Penampang, Sabah, Malaysia.
           </p>
           <p style="font-size: 0.84rem;">
-            <strong>Email:</strong> oongisvoce@gmail.com
+            <strong>Email:</strong> <a href="mailto:oongisvoce@gmail.com" style="color: var(--gold-light); text-decoration: none;">oongisvoce@gmail.com</a>
           </p>
         </div>
       </div>
 
-      <div style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 20px; display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--text-muted); flex-wrap: wrap; gap: 10px;">
+      <div style="border-top: 1px solid rgba(255,255,255,0.08); padding-top: 20px; display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--text-muted); flex-wrap: wrap; gap: 10px;">
         <div>Copyright &copy; 2026 Oongisvoce Academy of Music. All Rights Reserved.</div>
         <div style="cursor: pointer;" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">Back to Top &uarr;</div>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================
-       PROGRAM SYLLABUS MODAL
-       ======================================================================== -->
-  <div class="modal-backdrop" id="programModal" role="dialog" aria-modal="true">
-    <div class="modal-dialog">
-      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
-      <div style="margin-bottom: 16px;">
-        <span class="section-tag" id="modalTag">Syllabus Overview</span>
-        <h3 id="modalTitle" style="font-size: 1.4rem; color: #fff;">Program Title</h3>
-      </div>
-      <div class="modal-body">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; padding: 12px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius-sm); font-size: 0.8rem;">
-          <div><strong style="color: var(--gold-champagne);">Duration:</strong> <span id="modalDuration">13 Weeks</span></div>
-          <div><strong style="color: var(--gold-champagne);">Director:</strong> <span id="modalInstructor">Carrey Oliver</span></div>
-          <div><strong style="color: var(--gold-champagne);">Mode:</strong> <span id="modalMode">In-Person &amp; Hybrid</span></div>
-          <div><strong style="color: var(--gold-champagne);">Certification:</strong> <span id="modalCredentials">SCSM Australia</span></div>
-        </div>
-
-        <h4 style="color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px;">Program Overview</h4>
-        <p id="modalDesc" style="font-size: 0.86rem; line-height: 1.65;"></p>
-
-        <h4 style="color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px;">Curriculum &amp; Core Modules</h4>
-        <ul id="modalCurriculumList" style="margin: 8px 0 16px 20px; font-size: 0.85rem; color: var(--text-secondary);"></ul>
-
-        <h4 style="color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px;">Target Learner</h4>
-        <p id="modalSuitableFor" style="font-size: 0.86rem; line-height: 1.65;"></p>
-      </div>
-      <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 14px;">
-        <button class="btn btn-outline-gold btn-sm" id="modalDismissBtn">Close</button>
-        <button class="btn btn-gold btn-sm" id="modalEnrollBtn">Enroll in this Program &rarr;</button>
-      </div>
-    </div>
-  </div>
-
   <!-- JavaScript -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      // Bot-protected WhatsApp dispatcher (number assembled only on user action)
+      // Bot-protected WhatsApp dispatcher (no phone number exposed in markup)
       function openWhatsAppChat(message) {
         const codes = [54, 48, 49, 51, 53, 53, 50, 51, 56, 54, 57];
         const dest = codes.map(c => String.fromCharCode(c)).join('');
         const url = 'https://wa.me/' + dest + '?text=' + encodeURIComponent(message);
         window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
+      const whatsappAboutBtn = document.getElementById('whatsappAboutBtn');
+      if (whatsappAboutBtn) {
+        whatsappAboutBtn.addEventListener('click', () => {
+          openWhatsAppChat(
+            'Hello Oongisvoce Academy of Music, I just read your About page and would like to inquire about enrollment.'
+          );
+        });
       }
 
       // 1. Mobile Drawer Navigation
@@ -1538,254 +1909,32 @@
         link.addEventListener('click', closeDrawer);
       });
 
-      // Header Scroll
+      // 2. Sticky Header Scroll State
       const header = document.querySelector('.site-header');
       window.addEventListener('scroll', () => {
         if (window.scrollY > 40) header.classList.add('scrolled');
         else header.classList.remove('scrolled');
       });
 
-      // 2. Program Filtering
-      const filterBtns = document.querySelectorAll('.filter-btn');
-      const programCards = document.querySelectorAll('.program-card');
+      // 3. Chronicle Era Filtering
+      const filterBtns = document.querySelectorAll('.timeline-filters .filter-btn');
+      const timelineItems = document.querySelectorAll('.timeline-item');
 
       filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
           filterBtns.forEach(b => b.classList.remove('active'));
           btn.classList.add('active');
-          const filter = btn.getAttribute('data-filter');
+          const era = btn.getAttribute('data-era');
 
-          programCards.forEach(card => {
-            const cat = card.getAttribute('data-category');
-            if (filter === 'all' || cat.includes(filter)) {
-              card.style.display = 'flex';
+          timelineItems.forEach(item => {
+            if (era === 'all' || item.getAttribute('data-era') === era) {
+              item.style.display = 'block';
             } else {
-              card.style.display = 'none';
+              item.style.display = 'none';
             }
           });
         });
       });
-
-      // 3. YouTube Showcase Video Player Switcher
-      const youtubePlayer = document.getElementById('youtubePlayer');
-      const currentVideoTitle = document.getElementById('currentVideoTitle');
-      const watchOnYoutubeBtn = document.getElementById('watchOnYoutubeBtn');
-      const ytPlaylistItems = document.querySelectorAll('.yt-playlist-item');
-
-      ytPlaylistItems.forEach(item => {
-        item.addEventListener('click', () => {
-          ytPlaylistItems.forEach(i => i.classList.remove('active'));
-          item.classList.add('active');
-
-          const videoId = item.getAttribute('data-videoid');
-          const title = item.getAttribute('data-title');
-
-          youtubePlayer.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
-          currentVideoTitle.textContent = title;
-          watchOnYoutubeBtn.href = `https://www.youtube.com/watch?v=${videoId}`;
-        });
-      });
-
-      // 4. Program Modals
-      const programData = {
-        'music-lessons': {
-          title: 'Music Lessons & Instrument Instruction',
-          tag: 'Individual & Studio Coaching',
-          duration: 'Flexible Monthly Enrolment (Weekly 45 / 60 Min Sessions)',
-          instructor: 'Oongisvoce Certified Faculty & Music Consultants',
-          mode: '1-on-1 Private In-Studio (Donggongon Point) or Hybrid Online',
-          credentials: 'St. Cecilia School of Music (Australia) Certification & Progress Reports',
-          desc: 'Our comprehensive music lessons provide structured, personalized instruction designed for kids, teens, and adults. Whether your goal is to learn an instrument as a passionate hobby or pursue formal St. Cecilia School of Music (SCSM Australia) graded qualifications, our teachers cultivate proper technique, note reading, musicianship, and artistic confidence.',
-          curriculum: [
-            'Piano & Modern Keyboard: Finger technique, sight-reading, chord accompaniment & classical/modern repertoire',
-            'Vocal Coaching: Breath support, pitch correction, tone resonance & expressive song performance',
-            'Acoustic & Classical Guitar / Ukulele: Fretboard literacy, fingerpicking, rhythm strumming & solo pieces',
-            'Violin & Strings: Bowing ergonomics, intonation, posture & classical graded repertoire',
-            'Music Theory & Musicianship: Note reading, rhythm, scales, intervals & examination paper coaching'
-          ],
-          suitableFor: 'Young children (from age 5+), teenagers, working adults, and seniors. Open to complete beginners with no prior music background as well as intermediate players.'
-        },
-        'scsm-graded': {
-          title: 'SCSM Graded Examinations (Grades 1–8)',
-          tag: 'Australian Board Certification',
-          duration: 'Progressive Yearly / Semi-Annual Tracks',
-          instructor: 'SCSM Accredited Teaching Consultants',
-          mode: '1-on-1 Studio Mentorship + Mock Examination Benchmarks',
-          credentials: 'St. Cecilia School of Music (Australia) Certificate',
-          desc: 'Official examination partner in Sabah for SCSM International. We have guided over 1,500 exam achievers through graded examinations with a 100% pass rate since 2014.',
-          curriculum: [
-            'Four Contrasting Performance Repertoire Pieces',
-            'Technical Work: Scales, Arpeggios & Vocalise',
-            'Aural Pitch Diagnostics & Rhythmic Memory',
-            'Sight-Reading & Music Literacy Mastery',
-            'Viva Voce (Musical Knowledge & Score Analysis)'
-          ],
-          suitableFor: 'Students of Vocal, Piano, Guitar, Violin, and Music Theory seeking accredited international credentials.'
-        },
-        'scsm-diploma': {
-          title: 'SCSM Professional Performance Diplomas',
-          tag: 'Tertiary-standard Recital & Teaching Qualifications',
-          duration: '1 to 2 Years Intensive Preparation',
-          instructor: 'Carrey Oliver, F.Dip.SCSM, F.Musicol.ASMC',
-          mode: 'Advanced Private Masterclasses & Recital Adjudications',
-          credentials: 'Associate (A.Dip.SCSM), Licentiate (L.Dip.SCSM), and Fellowship (F.Dip.SCSM)',
-          desc: 'Our high-echelon diploma track prepares advanced vocalists and musicians for professional concert recitals, studio pedagogy, and music fellowship credentials.',
-          curriculum: [
-            'Full 45 to 60-Minute Thematic Recital Programme',
-            'Contemporary Vocal, Classical Art Songs or Operatic Aria Repertoire',
-            'Written Programme Notes & Historical Repertoire Thesis',
-            'Performance Stagecraft & Recital Adjudication Readiness'
-          ],
-          suitableFor: 'Advanced vocalists, piano candidates, ensemble conductors holding Grade 8 or equivalent.'
-        },
-        'taksir-vokal': {
-          title: 'Pensijilan TAKSIR Vokal (Standardized Vocal Assessment)',
-          tag: 'Tatacara Pentaksiran Seni Persembahan Vokal',
-          duration: 'Modular Intensive Workshop Series & Practical Adjudication Trials',
-          instructor: 'Carrey Oliver (FSCSM, FASMC) & Oongisvoce Vocal Consultants',
-          mode: 'In-Studio Workshops, Live Performance Scoring & Vocal Diagnostic Clinics',
-          credentials: 'Sijil Pencapaian / Pentauliahan TAKSIR Vokal (Oongisvoce Academy of Music)',
-          desc: 'Pensijilan TAKSIR Vokal (Tatacara Pentaksiran Seni Persembahan) is a proprietary, standardized assessment and adjudication system engineered by Oongisvoce Academy of Music. It addresses the lack of objective standards in singing competitions and performance assessments by providing calibrated assessment matrices, vocal health diagnostics, pitch accuracy benchmarks, and professional adjudication standards.',
-          curriculum: [
-            'Modul 1: Kaedah & Falsafah Pentaksiran Vokal (Memahami Rubrik Penilaian Standard & Kriteria Objektif)',
-            'Modul 2: Diagnostik Anatomi & Mekanik Suara (Postur, Pengurusan Nafas Appoggio, dan Resonans Vokal)',
-            'Modul 3: Akustik Pic, Intonasi & Keseimbangan Register (Passaggio & Voix Mixte)',
-            'Modul 4: Diksi, Sebutan Fonetik (IPA) & Penghayatan Emosi Muzikal',
-            'Modul 5: Penilaian Praktikal & Kalibrasi Juri (Simulasi Pemarkahan Pertandingan Nyanyian Sebenar)'
-          ],
-          suitableFor: 'Penyanyi solo, peserta pertandingan nyanyian, guru vokal, pemimpin koir, dan juri pertandingan seni suara yang ingin mendapatkan pentauliahan pemarkahan berstruktur.'
-        },
-        'ov-singers': {
-          title: 'The OV Singers Ensemble & Performance Choir',
-          tag: 'Premier Community Performing Choir',
-          duration: 'Ongoing Seasonal Concert Rehearsals',
-          instructor: 'Carrey Oliver (Founder & Principal Conductor)',
-          mode: 'Weekly Studio Rehearsals & Festival Tours',
-          credentials: 'The OV Singers Official Ensemble Member',
-          desc: "Founded in 2015 by Carrey Oliver, The OV Singers is Sabah's landmark community choir uniting passionate voices aged 15 to 50 for state, national, and international performances.",
-          curriculum: [
-            'Multi-Part Choral Harmony (Soprano, Alto, Tenor, Bass)',
-            'Traditional Sabahan & Indigenous Choral Arrangements',
-            'Sacred Renaissance, Classical & Contemporary Literature',
-            'Concert Stagecraft & Studio Recording'
-          ],
-          suitableFor: 'Singers aged 15–50 with a love for ensemble polyphony and cultural choral expression.'
-        },
-        'private-vocal': {
-          title: 'Private Vocal Artistry Masterclass',
-          tag: 'Personalized 1-on-1 Voice Training',
-          duration: 'Flexible Monthly Enrollment (Weekly 45 / 60 Min)',
-          instructor: 'Carrey Oliver & Senior Vocal Consultants',
-          mode: 'In-Studio (Penampang) or Interactive Online',
-          credentials: 'Academy Progress Report & Examination Pathway',
-          desc: 'Individualized vocal diagnostics to develop natural resonance, expand vocal range, smooth register breaks, and build lasting vocal health.',
-          curriculum: [
-            'Voice Anatomy & Breath Coordination',
-            'Range Extension & Mixed Voice Integration',
-            'Resonance Placement & Pharyngeal Tone',
-            'Audition, Competition & Recital Preparation'
-          ],
-          suitableFor: 'Beginners to seasoned vocalists aiming for rapid growth or audition preparation.'
-        }
-      };
-
-      const programModal = document.getElementById('programModal');
-      const modalCloseBtn = document.getElementById('modalCloseBtn');
-      const modalDismissBtn = document.getElementById('modalDismissBtn');
-      const modalEnrollBtn = document.getElementById('modalEnrollBtn');
-
-      function openModal(key) {
-        const item = programData[key];
-        if (!item) return;
-
-        document.getElementById('modalTitle').textContent = item.title;
-        document.getElementById('modalTag').textContent = item.tag;
-        document.getElementById('modalDuration').textContent = item.duration;
-        document.getElementById('modalInstructor').textContent = item.instructor;
-        document.getElementById('modalMode').textContent = item.mode;
-        document.getElementById('modalCredentials').textContent = item.credentials;
-        document.getElementById('modalDesc').textContent = item.desc;
-        document.getElementById('modalSuitableFor').textContent = item.suitableFor;
-
-        const list = document.getElementById('modalCurriculumList');
-        list.innerHTML = '';
-        item.curriculum.forEach(c => {
-          const li = document.createElement('li');
-          li.textContent = c;
-          list.appendChild(li);
-        });
-
-        modalEnrollBtn.onclick = () => {
-          closeModal();
-          window.location.hash = '#contact';
-        };
-
-        programModal.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeModal() {
-        programModal.classList.remove('active');
-        document.body.style.overflow = '';
-      }
-
-      document.querySelectorAll('.open-program-modal').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          e.preventDefault();
-          openModal(btn.getAttribute('data-program'));
-        });
-      });
-
-      if (modalCloseBtn) modalCloseBtn.addEventListener('click', closeModal);
-      if (modalDismissBtn) modalDismissBtn.addEventListener('click', closeModal);
-      if (programModal) {
-        programModal.addEventListener('click', (e) => {
-          if (e.target === programModal) closeModal();
-        });
-      }
-
-      // 5. Direct WhatsApp Button (Bot-Protected)
-      const whatsappDirectBtn = document.getElementById('whatsappDirectBtn');
-      if (whatsappDirectBtn) {
-        whatsappDirectBtn.addEventListener('click', () => {
-          openWhatsAppChat(
-            'Hello Oongisvoce Academy of Music, I would like to inquire about music lessons and enrollment.'
-          );
-        });
-      }
-
-      // 6. Contact Form WhatsApp Redirection (Bot-Protected)
-      const form = document.getElementById('contactForm');
-      if (form) {
-        form.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const name = document.getElementById('contactName').value.trim();
-          const phone = document.getElementById('contactPhone').value.trim();
-          const email = document.getElementById('contactEmail').value.trim();
-          const program = document.getElementById('contactProgram').value;
-          const msg = document.getElementById('contactMessage').value.trim();
-
-          const text =
-            `Hello Oongisvoce Academy,
-
-` +
-            `I would like to inquire about enrollment:
-` +
-            `• Name: ${name}
-` +
-            `• Phone: ${phone}
-` +
-            `• Email: ${email}
-` +
-            `• Program: ${program}
-` +
-            (msg ? `• Message: ${msg}
-` : '');
-
-          openWhatsAppChat(text);
-          form.reset();
-        });
-      }
     });
   </script>
 </body>
