@@ -6,14 +6,14 @@
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   
   <!-- SEO & Social Meta Tags -->
-  <title>Oongisvoce Academy of Music | Vocal Pedagogy, Choral Arts & SCSM Certification | Sabah</title>
+  <title>Oongisvoce Academy of Music | Vocal Pedagogy, Choral Arts &amp; SCSM Certification | Sabah</title>
   <meta name="description" content="Established in 2014 in Donggongon, Penampang, Sabah. Oongisvoce Academy of Music is the premier academy for vocal mastery, The OV Singers, and St. Cecilia School of Music (Australia) certification.">
   <meta name="author" content="Oongisvoce Academy of Music">
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oongisvocemusic.com/">
-  <meta property="og:title" content="Oongisvoce Academy of Music | Cultivating Vocal Mastery & Artistic Distinction">
+  <meta property="og:title" content="Oongisvoce Academy of Music | Cultivating Vocal Mastery &amp; Artistic Distinction">
   <meta property="og:description" content="Sabah's premier vocal institute, choral center, and St. Cecilia School of Music (Australia) partner center in Penampang.">
 
   <!-- Google Web Fonts -->
@@ -119,6 +119,16 @@
       background: rgba(212, 175, 55, 0.12);
       border-color: var(--gold-light);
     }
+    .btn-whatsapp {
+      background: #25D366;
+      color: #0b1a10;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.28);
+    }
+    .btn-whatsapp:hover {
+      background: #2ee673;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.45);
+    }
     .btn-sm { padding: 9px 18px; font-size: 0.78rem; }
 
     /* Sections */
@@ -179,6 +189,10 @@
       font-weight: 800;
       font-size: 1.15rem;
       flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
     }
     .brand-name { font-size: 1.1rem; color: #fff; line-height: 1.1; }
     .brand-subtitle {
@@ -485,7 +499,7 @@
     .yt-iframe-wrap {
       position: relative;
       width: 100%;
-      padding-top: 56.25%; /* 16:9 Aspect Ratio */
+      padding-top: 56.25%;
       border-radius: var(--radius-sm);
       overflow: hidden;
       background: #000;
@@ -520,7 +534,7 @@
     .yt-track-title { font-size: 0.82rem; font-weight: 600; color: #fff; }
     .yt-track-desc { font-size: 0.72rem; color: var(--text-muted); }
 
-    /* OPTION A: FEATURED PLAYLIST HANDOFF BANNER */
+    /* FEATURED PLAYLIST HANDOFF BANNER */
     .yt-playlist-banner {
       margin-top: 18px;
       padding: 18px 22px;
@@ -574,7 +588,7 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 26px;
-      margin-top: 40px;
+      margin-top: 12px;
     }
     .faculty-card {
       display: grid;
@@ -590,7 +604,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: top center; /* Keeps heads and faces visible */
+      object-position: top center;
     }
     .faculty-info { padding: 24px; display: flex; flex-direction: column; justify-content: center; }
     .faculty-role { font-size: 0.74rem; text-transform: uppercase; color: var(--gold-primary); letter-spacing: 0.14em; }
@@ -657,6 +671,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
+      flex-wrap: wrap;
     }
 
     /* Footer */
@@ -727,7 +742,6 @@
       .hero-title { font-size: 2.2rem; }
       .hero-main-card { height: 350px; }
       
-      /* Mobile Badge fix: flow naturally right beneath card without clipping */
       .hero-floating-badge {
         position: relative;
         bottom: auto; left: auto; right: auto;
@@ -775,9 +789,9 @@
 
       <nav class="nav-menu" aria-label="Main Navigation">
         <a href="#home" class="nav-link active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#programs" class="nav-link">Coaching & Programs</a>
-        <a href="#media" class="nav-link">Media & Previews</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="#programs" class="nav-link">Coaching &amp; Programs</a>
+        <a href="#media" class="nav-link">Media &amp; Previews</a>
         <a href="#contact" class="nav-link">Enrollment</a>
       </nav>
 
@@ -801,14 +815,14 @@
           <div class="brand-crest" style="width: 36px; height: 36px; font-size: 1rem;">OV</div>
           <span class="brand-name" style="font-size: 1rem;">OONGISVOCE</span>
         </div>
-        <button class="modal-close-btn" id="drawerCloseBtn" style="position: static;">&times;</button>
+        <button class="modal-close-btn" id="drawerCloseBtn" style="position: static;" aria-label="Close navigation">&times;</button>
       </div>
       <nav class="mobile-nav-links">
-        <a href="#home" class="mobile-nav-link active">Home <span>→</span></a>
-        <a href="#about" class="mobile-nav-link">About <span>→</span></a>
-        <a href="#programs" class="mobile-nav-link">Coaching & Programs <span>→</span></a>
-        <a href="#media" class="mobile-nav-link">Media & Previews <span>→</span></a>
-        <a href="#contact" class="mobile-nav-link">Enrollment <span>→</span></a>
+        <a href="#home" class="mobile-nav-link active">Home <span>&rarr;</span></a>
+        <a href="about.html" class="mobile-nav-link">About <span>&rarr;</span></a>
+        <a href="#programs" class="mobile-nav-link">Coaching &amp; Programs <span>&rarr;</span></a>
+        <a href="#media" class="mobile-nav-link">Media &amp; Previews <span>&rarr;</span></a>
+        <a href="#contact" class="mobile-nav-link">Enrollment <span>&rarr;</span></a>
       </nav>
     </div>
     <div>
@@ -820,7 +834,7 @@
   </aside>
 
   <!-- ========================================================================
-       HERO SECTION (CORRECT SCSM TEXT & NO BAD OVERLAPS)
+       HERO SECTION
        ======================================================================== -->
   <main>
     <section id="home" class="hero">
@@ -828,10 +842,10 @@
         <div class="hero-content">
           <div class="hero-badge">
             <span>✨</span>
-            <span>Premier Vocal & Choral Academy in Sabah</span>
+            <span>Premier Vocal &amp; Choral Academy in Sabah</span>
           </div>
           <h1 class="hero-title">
-            Cultivating <span class="text-gold-gradient">Vocal Mastery</span> & Artistic Distinction
+            Cultivating <span class="text-gold-gradient">Vocal Mastery</span> &amp; Artistic Distinction
           </h1>
           <p class="hero-desc">
             Established in 2014 in Donggongon, Penampang, Oongisvoce Academy of Music provides world-class vocal coaching, choral leadership through The OV Singers, and international qualifications under the St. Cecilia School of Music (SCSM Australia).
@@ -869,10 +883,10 @@
         <div class="hero-visual">
           <div class="hero-card-stack">
             <div class="hero-main-card">
-              <img src="tovs2026b.png" alt="The OV Singers & Faculty">
+              <img src="tovs2026b.png" alt="The OV Singers &amp; Faculty">
               <div class="hero-card-overlay">
-                <h4 style="color: #fff; font-size: 1.25rem;">The OV Singers & Faculty</h4>
-                <p style="color: var(--gold-light); font-size: 0.85rem; margin-bottom: 0;">Harmonizing Sabahan Cultural Heritage & Contemporary Technique</p>
+                <h4 style="color: #fff; font-size: 1.25rem;">The OV Singers &amp; Faculty</h4>
+                <p style="color: var(--gold-light); font-size: 0.85rem; margin-bottom: 0;">Harmonizing Sabahan Cultural Heritage &amp; Contemporary Technique</p>
               </div>
             </div>
 
@@ -895,7 +909,7 @@
     <section class="section-padding" style="background: rgba(14, 14, 18, 0.6);">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Academic & Choral Standards</div>
+          <div class="section-tag">Academic &amp; Choral Standards</div>
           <h2 class="section-title">The Foundation of <span class="text-gold-gradient">Musical Excellence</span></h2>
           <p class="section-subtitle">
             We merge rigorous vocal science with stage presentation, preparing musicians from foundational breath work to international concert diplomas.
@@ -927,7 +941,7 @@
             <div class="pillar-icon">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
             </div>
-            <h3 class="pillar-title">Stage & Performance Arena</h3>
+            <h3 class="pillar-title">Stage &amp; Performance Arena</h3>
             <p class="pillar-desc">
               Home to The OV Singers, our celebrated community ensemble performing at the Sabah State Harvest Festival (Pesta Kaamatan), regional choral symphonies, and state functions.
             </p>
@@ -942,8 +956,8 @@
     <section id="programs" class="section-padding">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Curriculum & Certification</div>
-          <h2 class="section-title">Coaching & <span class="text-gold-gradient">Specialized Programs</span></h2>
+          <div class="section-tag">Curriculum &amp; Certification</div>
+          <h2 class="section-title">Coaching &amp; <span class="text-gold-gradient">Specialized Programs</span></h2>
           <p class="section-subtitle">
             Structured musical pathways ranging from accelerated ensemble performance to internationally recognized music examination diplomas.
           </p>
@@ -951,29 +965,29 @@
 
         <div class="program-filters">
           <button class="filter-btn active" data-filter="all">All Programs</button>
-          <button class="filter-btn" data-filter="choral">Choral & Ensemble</button>
-          <button class="filter-btn" data-filter="vocal">Vocal Solo & Masterclass</button>
-          <button class="filter-btn" data-filter="certification">SCSM Exams & Diplomas</button>
+          <button class="filter-btn" data-filter="choral">Choral &amp; Ensemble</button>
+          <button class="filter-btn" data-filter="vocal">Vocal Solo &amp; Masterclass</button>
+          <button class="filter-btn" data-filter="certification">SCSM Exams &amp; Diplomas</button>
         </div>
 
         <div class="programs-grid">
           <!-- 1. Music Lessons -->
           <div class="glass-panel program-card" data-category="vocal instrumental">
-            <span class="program-card-badge">Kids, Teens & Adults</span>
+            <span class="program-card-badge">Kids, Teens &amp; Adults</span>
             <div class="program-card-img">
               <img src="ovmusiclearning.jpg" alt="Music Lessons at Oongisvoce">
             </div>
             <div class="program-card-body">
-              <h3 class="program-title">Music Lessons & Instruction</h3>
+              <h3 class="program-title">Music Lessons &amp; Instruction</h3>
               <p class="program-snippet">
                 Structured 1-on-1 private lessons in Piano, Vocal, Guitar, Ukulele, Violin, and Music Theory. Tailored for beginners starting from scratch to advanced learners preparing for international SCSM board exams.
               </p>
               <div class="program-meta-list">
                 <div class="meta-row"><span>Disciplines:</span><strong>Piano, Voice, Guitar, Violin, Theory</strong></div>
-                <div class="meta-row"><span>Levels:</span><strong>Beginner to Grade 8 & Leisure</strong></div>
+                <div class="meta-row"><span>Levels:</span><strong>Beginner to Grade 8 &amp; Leisure</strong></div>
                 <div class="meta-row"><span>Format:</span><strong>Weekly 1-on-1 In-Studio Sessions</strong></div>
               </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="music-lessons">View Course Details →</button>
+              <button class="btn btn-gold btn-sm open-program-modal" data-program="music-lessons">View Course Details &rarr;</button>
             </div>
           </div>
 
@@ -993,7 +1007,7 @@
                 <div class="meta-row"><span>Board:</span><strong>SCSM Australia</strong></div>
                 <div class="meta-row"><span>Pass Rate:</span><strong>100% Proven Record</strong></div>
               </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="scsm-graded">View Syllabus →</button>
+              <button class="btn btn-gold btn-sm open-program-modal" data-program="scsm-graded">View Syllabus &rarr;</button>
             </div>
           </div>
 
@@ -1013,7 +1027,7 @@
                 <div class="meta-row"><span>Prerequisite:</span><strong>Grade 8 or Equivalent</strong></div>
                 <div class="meta-row"><span>Format:</span><strong>Recital + Viva Voce</strong></div>
               </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="scsm-diploma">View Syllabus →</button>
+              <button class="btn btn-gold btn-sm open-program-modal" data-program="scsm-diploma">View Syllabus &rarr;</button>
             </div>
           </div>
 
@@ -1026,14 +1040,14 @@
             <div class="program-card-body">
               <h3 class="program-title">Pensijilan TAKSIR Vokal</h3>
               <p class="program-snippet">
-                Tatacara Pentaksiran Seni Persembahan (TAKSIR Vokal) is Oongisvoce’s standardized vocal diagnostic and adjudication framework. Designed to benchmark singing competency, register transitions, vocal health, and objective scoring standards for contestants, coaches, and judges.
+                Tatacara Pentaksiran Seni Persembahan (TAKSIR Vokal) is Oongisvoce's standardized vocal diagnostic and adjudication framework. Designed to benchmark singing competency, register transitions, vocal health, and objective scoring standards for contestants, coaches, and judges.
               </p>
               <div class="program-meta-list">
-                <div class="meta-row"><span>Framework:</span><strong>TAKSIR Level 1, 2 & Adjudicator</strong></div>
-                <div class="meta-row"><span>Target:</span><strong>Singers, Coaches & Judges</strong></div>
-                <div class="meta-row"><span>Format:</span><strong>Intensive Workshops & Practicum</strong></div>
+                <div class="meta-row"><span>Framework:</span><strong>TAKSIR Level 1, 2 &amp; Adjudicator</strong></div>
+                <div class="meta-row"><span>Target:</span><strong>Singers, Coaches &amp; Judges</strong></div>
+                <div class="meta-row"><span>Format:</span><strong>Intensive Workshops &amp; Practicum</strong></div>
               </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="taksir-vokal">View Syllabus →</button>
+              <button class="btn btn-gold btn-sm open-program-modal" data-program="taksir-vokal">View Syllabus &rarr;</button>
             </div>
           </div>
 
@@ -1051,9 +1065,9 @@
               <div class="program-meta-list">
                 <div class="meta-row"><span>Audition:</span><strong>Seasonal Intake</strong></div>
                 <div class="meta-row"><span>Ages:</span><strong>15 to 50 Years</strong></div>
-                <div class="meta-row"><span>Stages:</span><strong>State & International</strong></div>
+                <div class="meta-row"><span>Stages:</span><strong>State &amp; International</strong></div>
               </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="ov-singers">View Details →</button>
+              <button class="btn btn-gold btn-sm open-program-modal" data-program="ov-singers">View Details &rarr;</button>
             </div>
           </div>
 
@@ -1073,7 +1087,7 @@
                 <div class="meta-row"><span>Mode:</span><strong>In-Studio or Hybrid Online</strong></div>
                 <div class="meta-row"><span>Target:</span><strong>Beginner to Concert Level</strong></div>
               </div>
-              <button class="btn btn-gold btn-sm open-program-modal" data-program="private-vocal">View Syllabus →</button>
+              <button class="btn btn-gold btn-sm open-program-modal" data-program="private-vocal">View Syllabus &rarr;</button>
             </div>
           </div>
         </div>
@@ -1081,23 +1095,23 @@
     </section>
 
     <!-- ========================================================================
-         MEDIA & YOUTUBE VIDEO SHOWCASE PLAYER (OPTION A + APPROACH 1 INTEGRATED)
+         MEDIA & YOUTUBE VIDEO SHOWCASE PLAYER
          ======================================================================== -->
     <section id="media" class="section-padding" style="background: rgba(14, 14, 18, 0.45);">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Performances & Broadcasts</div>
-          <h2 class="section-title">Video Previews & <span class="text-gold-gradient">Concert Moments</span></h2>
+          <div class="section-tag">Performances &amp; Broadcasts</div>
+          <h2 class="section-title">Video Previews &amp; <span class="text-gold-gradient">Concert Moments</span></h2>
           <p class="section-subtitle">
             Watch live recordings from The OV Singers, our choral festivals, and student masterclass recitals.
           </p>
         </div>
 
-        <!-- YouTube Video Showcase Player -->
+        <!-- YouTube Video Showcase Player (Synced with Track 1) -->
         <div class="yt-player-box">
           <div class="yt-iframe-wrap">
             <iframe id="youtubePlayer" 
-                    src="https://www.youtube-nocookie.com/embed/EkcFY1lBGoc" 
+                    src="https://www.youtube-nocookie.com/embed/VrCXnYAmA3E?rel=0" 
                     title="Oongisvoce Video Preview" 
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                     allowfullscreen>
@@ -1107,17 +1121,17 @@
           <div style="margin-top: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
             <div>
               <span class="section-tag" style="margin-bottom: 2px;">Selected Performance</span>
-              <h3 id="currentVideoTitle" style="font-size: 1.25rem; color: #fff;">Sabah Choral Suite (Live Kaamatan Showcase)</h3>
+              <h3 id="currentVideoTitle" style="font-size: 1.25rem; color: #fff;">Yang Sedang-Sedang Saja Medley (Live Concert Showcase)</h3>
             </div>
-            <a id="watchOnYoutubeBtn" href="https://www.youtube.com/watch?v=EkcFY1lBGoc" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm">
-              Watch on YouTube ↗
+            <a id="watchOnYoutubeBtn" href="https://www.youtube.com/watch?v=VrCXnYAmA3E" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold btn-sm">
+              Watch on YouTube &nearr;
             </a>
           </div>
 
-          <!-- Video Playlist Selectors (Replace data-videoid with your 11-char video IDs) -->
+          <!-- Video Playlist Selectors -->
           <div class="yt-playlist-bar">
             <!-- Video 1 -->
-            <div class="yt-playlist-item active" data-videoid="VrCXnYAmA3E" data-title="Sabah Choral Suite (Live Concert Showcase)">
+            <div class="yt-playlist-item active" data-videoid="VrCXnYAmA3E" data-title="Yang Sedang-Sedang Saja Medley (Live Concert Showcase)">
               <span class="yt-track-title">1. Yang Sedang-Sedang Saja Medley</span>
               <span class="yt-track-desc">The OV Singers • Live Performance</span>
             </div>
@@ -1132,14 +1146,13 @@
               <span class="yt-track-desc">Vocal Student Project</span>
             </div>
             <!-- Video 4 -->
-            <div class="yt-playlist-item" data-videoid="DYF8maA8Udk" data-title="MV Production (Student-Teacher Project)">
+            <div class="yt-playlist-item" data-videoid="DYF8maA8Udk" data-title="Raati Piupusan (Student-Teacher MV Project)">
               <span class="yt-track-title">4. Raati Piupusan • Celistha</span>
               <span class="yt-track-desc">Our teacher's composition</span>
             </div>
           </div>
 
-          <!-- OPTION A (APPROACH 1): DEDICATED YOUTUBE PLAYLIST HERO BANNER -->
-          <!-- Replace YOUR_PLAYLIST_ID with the actual YouTube playlist ID (the string after list=) -->
+          <!-- DEDICATED YOUTUBE PLAYLIST HERO BANNER -->
           <a href="https://youtube.com/playlist?list=PLGr3A68hcyqR68kAi37ythDJctiev8JAr&si=ktuz1CYNTh6xRnho" 
              target="_blank" 
              rel="noopener noreferrer" 
@@ -1147,7 +1160,6 @@
              aria-label="Explore Full YouTube Concert Playlist">
             <div class="playlist-banner-left">
               <div class="playlist-icon-disc">
-                <!-- Stacked Playlist SVG Icon -->
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                   <line x1="21" y1="15" x2="9" y2="15"></line>
                   <line x1="21" y1="9" x2="9" y2="9"></line>
@@ -1162,7 +1174,7 @@
               </div>
             </div>
             <div class="btn btn-gold btn-sm" style="flex-shrink: 0; pointer-events: none;">
-              <span>Open YouTube Playlist ↗</span>
+              <span>Open YouTube Playlist &nearr;</span>
             </div>
           </a>
 
@@ -1171,16 +1183,26 @@
     </section>
 
     <!-- ========================================================================
-         ABOUT SECTION & FACULTY
+         THE OV FACULTY SECTION (WRAPPED IN SECTION + CONTAINER + LINK TO ABOUT.HTML)
          ======================================================================== -->
-    <div class="faculty-grid">
+    <section id="faculty" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">The OV Faculty • SCSM Certified</div>
+          <h2 class="section-title">Academy Leadership &amp; <span class="text-gold-gradient">Certified Educators</span></h2>
+          <p class="section-subtitle">
+            Guided by internationally accredited musicians, educators, and performers dedicated to cultivating vocal and choral excellence in Sabah since March 2014.
+          </p>
+        </div>
+
+        <div class="faculty-grid">
           <!-- 1. Carrey Oliver -->
           <div class="glass-panel faculty-card">
             <div class="faculty-photo">
               <img src="klee2026b.png" alt="Carrey Oliver">
             </div>
             <div class="faculty-info">
-              <span class="faculty-role">Artistic Director & Conductor</span>
+              <span class="faculty-role">Artistic Director &amp; Conductor</span>
               <h3 class="faculty-name">Carrey Oliver</h3>
               <div class="faculty-credentials">
                 <span class="credential-pill">MBA (UK)</span>
@@ -1189,7 +1211,7 @@
                 <span class="credential-pill">SCSM Malaysia Coordinator</span>
               </div>
               <p class="faculty-bio">
-                Fellow of the St. Cecilia School of Music (Australia) and Australian Society of Musicology & Composition. Founder of The OV Singers, vocal pedagogue over 20 years, academic scholar, and a singer-songwriter.
+                Fellow of the St. Cecilia School of Music (Australia) and Australian Society of Musicology &amp; Composition. Founder of The OV Singers, vocal pedagogue over 20 years, academic scholar, and a singer-songwriter.
               </p>
             </div>
           </div>
@@ -1214,10 +1236,10 @@
             </div>
           </div>
 
-          <!-- 3. Fifiana Christin Morie (Replace with actual details) -->
+          <!-- 3. Fifiana Christin Morie -->
           <div class="glass-panel faculty-card">
             <div class="faculty-photo">
-              <img src="fifianacmorie.png" alt="Faculty Member 3">
+              <img src="fifianacmorie.png" alt="Fifiana Christin Morie">
             </div>
             <div class="faculty-info">
               <span class="faculty-role">Voice and Piano Teacher</span>
@@ -1234,10 +1256,10 @@
             </div>
           </div>
 
-          <!-- 4. Elvin Mimming (Replace with actual details) -->
+          <!-- 4. Elvin Mimming -->
           <div class="glass-panel faculty-card">
             <div class="faculty-photo">
-              <img src="elvinmimming.png" alt="Faculty Member 4">
+              <img src="elvinmimming.png" alt="Elvin Mimming">
             </div>
             <div class="faculty-info">
               <span class="faculty-role">Administrative</span>
@@ -1254,13 +1276,21 @@
           </div>
         </div>
 
+        <div style="text-align: center; margin-top: 38px;">
+          <a href="about.html" class="btn btn-outline-gold">
+            <span>Explore Our Full Story, Legacy &amp; Achievements &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- ========================================================================
-         CONTACT & ENROLLMENT (DISPATCHES DIRECTLY VIA WHATSAPP)
+         CONTACT & ENROLLMENT (ANTI-BOT WHATSAPP BUTTON & FORM)
          ======================================================================== -->
     <section id="contact" class="section-padding" style="background: rgba(14, 14, 18, 0.45);">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Enrollment & Inquiries</div>
+          <div class="section-tag">Enrollment &amp; Inquiries</div>
           <h2 class="section-title">Begin Your <span class="text-gold-gradient">Musical Journey</span></h2>
           <p class="section-subtitle">
             Let us know your musical goals. Submit the form below to initiate an enrollment consultation.
@@ -1281,7 +1311,7 @@
                 </div>
                 <div class="form-group">
                   <label class="form-label" for="contactPhone">Contact No. / WhatsApp *</label>
-                  <input type="tel" id="contactPhone" class="form-control" placeholder="e.g. 60105529969" required>
+                  <input type="tel" id="contactPhone" class="form-control" placeholder="e.g. +6012-345 6789" required>
                 </div>
               </div>
 
@@ -1299,8 +1329,8 @@
                     <option value="Pensijilan TAKSIR Vokal">Pensijilan TAKSIR Vokal (Standardized Assessment)</option>
                     <option value="The OV Singers Choir Audition">The OV Singers Choir Audition</option>
                     <option value="Private Vocal Coaching (1-on-1)">Private Vocal Coaching (1-on-1)</option>
-                    <option value="Piano & Modern Keyboard">Piano & Modern Keyboard</option>
-                    <option value="Guitar & Strings">Guitar & Strings</option>
+                    <option value="Piano & Modern Keyboard">Piano &amp; Modern Keyboard</option>
+                    <option value="Guitar & Strings">Guitar &amp; Strings</option>
                   </select>
                 </div>
               </div>
@@ -1311,14 +1341,14 @@
               </div>
 
               <button type="submit" class="btn btn-gold" style="width: 100%;">
-                <span>Submit & Send via WhatsApp</span>
+                <span>Submit &amp; Send via WhatsApp</span>
               </button>
             </form>
           </div>
 
           <!-- Studio Info -->
           <div class="glass-panel studio-info-card">
-            <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Studio Location & Contact</h3>
+            <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Studio Location &amp; Contact</h3>
             <p style="font-size: 0.88rem; margin-bottom: 22px;">Reach our admissions and faculty coordinators directly.</p>
 
             <div class="info-item">
@@ -1359,14 +1389,18 @@
               </div>
             </div>
 
+            <!-- Bot-Protected WhatsApp Direct Button (No phone number in HTML markup) -->
             <div class="whatsapp-card">
               <div>
                 <h5 style="color: #4efa90; margin-bottom: 2px;">Chat on WhatsApp</h5>
                 <p style="font-size: 0.76rem; color: var(--text-secondary); margin-bottom: 0;">Instant inquiries with our admissions team</p>
               </div>
-              <a href="https://wa.me/60135523869?text=Hello%20Oongisvoce%20Academy%20of%20Music,%20I%20would%20like%20to%20inquire%20about%20music%20lessons%20and%20enrollment." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm" style="background: #25D366; color: #fff;">
-                Chat Now
-              </a>
+              <button type="button" id="whatsappDirectBtn" class="btn btn-whatsapp btn-sm" aria-label="Open WhatsApp chat with Oongisvoce Admissions">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.3-1.65a11.87 11.87 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.52-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+                </svg>
+                <span>Message Admissions</span>
+              </button>
             </div>
           </div>
         </div>
@@ -1397,10 +1431,10 @@
           <h4 class="footer-heading">Quick Links</h4>
           <ul class="footer-links">
             <li><a href="#home" class="footer-link">Home Overview</a></li>
-            <li><a href="#about" class="footer-link">About Academy</a></li>
+            <li><a href="about.html" class="footer-link">About Academy</a></li>
             <li><a href="#programs" class="footer-link">SCSM Certification</a></li>
             <li><a href="#programs" class="footer-link">OVEC Choral Program</a></li>
-            <li><a href="#contact" class="footer-link">Enrollment & Contact</a></li>
+            <li><a href="#contact" class="footer-link">Enrollment &amp; Contact</a></li>
           </ul>
         </div>
 
@@ -1408,7 +1442,7 @@
           <h4 class="footer-heading">Disciplines</h4>
           <ul class="footer-links">
             <li><a href="#programs" class="footer-link">Vocal Pedagogy</a></li>
-            <li><a href="#programs" class="footer-link">Piano & Keyboard</a></li>
+            <li><a href="#programs" class="footer-link">Piano &amp; Keyboard</a></li>
             <li><a href="#programs" class="footer-link">Choral Ensemble</a></li>
             <li><a href="#programs" class="footer-link">TAKSIR Vokal</a></li>
             <li><a href="#programs" class="footer-link">SCSM Diplomas</a></li>
@@ -1429,7 +1463,7 @@
 
       <div style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 20px; display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--text-muted); flex-wrap: wrap; gap: 10px;">
         <div>Copyright &copy; 2026 Oongisvoce Academy of Music. All Rights Reserved.</div>
-        <div style="cursor: pointer;" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">Back to Top ↑</div>
+        <div style="cursor: pointer;" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">Back to Top &uarr;</div>
       </div>
     </div>
   </footer>
@@ -1439,7 +1473,7 @@
        ======================================================================== -->
   <div class="modal-backdrop" id="programModal" role="dialog" aria-modal="true">
     <div class="modal-dialog">
-      <button class="modal-close-btn" id="modalCloseBtn">&times;</button>
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
       <div style="margin-bottom: 16px;">
         <span class="section-tag" id="modalTag">Syllabus Overview</span>
         <h3 id="modalTitle" style="font-size: 1.4rem; color: #fff;">Program Title</h3>
@@ -1448,14 +1482,14 @@
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; padding: 12px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius-sm); font-size: 0.8rem;">
           <div><strong style="color: var(--gold-champagne);">Duration:</strong> <span id="modalDuration">13 Weeks</span></div>
           <div><strong style="color: var(--gold-champagne);">Director:</strong> <span id="modalInstructor">Carrey Oliver</span></div>
-          <div><strong style="color: var(--gold-champagne);">Mode:</strong> <span id="modalMode">In-Person & Hybrid</span></div>
+          <div><strong style="color: var(--gold-champagne);">Mode:</strong> <span id="modalMode">In-Person &amp; Hybrid</span></div>
           <div><strong style="color: var(--gold-champagne);">Certification:</strong> <span id="modalCredentials">SCSM Australia</span></div>
         </div>
 
         <h4 style="color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px;">Program Overview</h4>
         <p id="modalDesc" style="font-size: 0.86rem; line-height: 1.65;"></p>
 
-        <h4 style="color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px;">Curriculum & Core Modules</h4>
+        <h4 style="color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px;">Curriculum &amp; Core Modules</h4>
         <ul id="modalCurriculumList" style="margin: 8px 0 16px 20px; font-size: 0.85rem; color: var(--text-secondary);"></ul>
 
         <h4 style="color: var(--gold-light); font-size: 0.95rem; margin-bottom: 6px;">Target Learner</h4>
@@ -1463,7 +1497,7 @@
       </div>
       <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.06); padding-top: 14px;">
         <button class="btn btn-outline-gold btn-sm" id="modalDismissBtn">Close</button>
-        <button class="btn btn-gold btn-sm" id="modalEnrollBtn">Enroll in this Program →</button>
+        <button class="btn btn-gold btn-sm" id="modalEnrollBtn">Enroll in this Program &rarr;</button>
       </div>
     </div>
   </div>
@@ -1471,6 +1505,14 @@
   <!-- JavaScript -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
+      // Bot-protected WhatsApp dispatcher (number assembled only on user action)
+      function openWhatsAppChat(message) {
+        const codes = [54, 48, 49, 51, 53, 53, 50, 51, 56, 54, 57];
+        const dest = codes.map(c => String.fromCharCode(c)).join('');
+        const url = 'https://wa.me/' + dest + '?text=' + encodeURIComponent(message);
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
       // 1. Mobile Drawer Navigation
       const mobileToggle = document.getElementById('mobileToggle');
       const mobileDrawer = document.getElementById('mobileDrawer');
@@ -1555,13 +1597,13 @@
           credentials: 'St. Cecilia School of Music (Australia) Certification & Progress Reports',
           desc: 'Our comprehensive music lessons provide structured, personalized instruction designed for kids, teens, and adults. Whether your goal is to learn an instrument as a passionate hobby or pursue formal St. Cecilia School of Music (SCSM Australia) graded qualifications, our teachers cultivate proper technique, note reading, musicianship, and artistic confidence.',
           curriculum: [
-            'Piano & Modern Keyboard — Finger technique, sight-reading, chord accompaniment & classical/modern repertoire',
-            'Vocal Coaching — Breath support, pitch correction, tone resonance & expressive song performance',
-            'Acoustic & Classical Guitar / Ukulele — Fretboard literacy, fingerpicking, rhythm strumming & solo pieces',
-            'Violin & Strings — Bowing ergonomics, intonation, posture & classical graded repertoire',
-            'Music Theory & Musicianship — Note reading, rhythm, scales, intervals & examination paper coaching'
+            'Piano & Modern Keyboard: Finger technique, sight-reading, chord accompaniment & classical/modern repertoire',
+            'Vocal Coaching: Breath support, pitch correction, tone resonance & expressive song performance',
+            'Acoustic & Classical Guitar / Ukulele: Fretboard literacy, fingerpicking, rhythm strumming & solo pieces',
+            'Violin & Strings: Bowing ergonomics, intonation, posture & classical graded repertoire',
+            'Music Theory & Musicianship: Note reading, rhythm, scales, intervals & examination paper coaching'
           ],
-          suitableFor: 'Young children (from age 5+), teenagers, working adults, and seniors — open to complete beginners with no prior music background as well as intermediate players.'
+          suitableFor: 'Young children (from age 5+), teenagers, working adults, and seniors. Open to complete beginners with no prior music background as well as intermediate players.'
         },
         'scsm-graded': {
           title: 'SCSM Graded Examinations (Grades 1–8)',
@@ -1605,11 +1647,11 @@
           credentials: 'Sijil Pencapaian / Pentauliahan TAKSIR Vokal (Oongisvoce Academy of Music)',
           desc: 'Pensijilan TAKSIR Vokal (Tatacara Pentaksiran Seni Persembahan) is a proprietary, standardized assessment and adjudication system engineered by Oongisvoce Academy of Music. It addresses the lack of objective standards in singing competitions and performance assessments by providing calibrated assessment matrices, vocal health diagnostics, pitch accuracy benchmarks, and professional adjudication standards.',
           curriculum: [
-            'Modul 1: Kaedah & Falsafah Pentaksiran Vokal — Memahami Rubrik Penilaian Standard & Kriteria Objektif',
-            'Modul 2: Diagnostik Anatomi & Mekanik Suara — Postur, Pengurusan Nafas (Appoggio), dan Resonans Vokal',
+            'Modul 1: Kaedah & Falsafah Pentaksiran Vokal (Memahami Rubrik Penilaian Standard & Kriteria Objektif)',
+            'Modul 2: Diagnostik Anatomi & Mekanik Suara (Postur, Pengurusan Nafas Appoggio, dan Resonans Vokal)',
             'Modul 3: Akustik Pic, Intonasi & Keseimbangan Register (Passaggio & Voix Mixte)',
             'Modul 4: Diksi, Sebutan Fonetik (IPA) & Penghayatan Emosi Muzikal',
-            'Modul 5: Penilaian Praktikal & Kalibrasi Juri — Simulasi Pemarkahan Pertandingan Nyanyian Sebenar'
+            'Modul 5: Penilaian Praktikal & Kalibrasi Juri (Simulasi Pemarkahan Pertandingan Nyanyian Sebenar)'
           ],
           suitableFor: 'Penyanyi solo, peserta pertandingan nyanyian, guru vokal, pemimpin koir, dan juri pertandingan seni suara yang ingin mendapatkan pentauliahan pemarkahan berstruktur.'
         },
@@ -1620,7 +1662,7 @@
           instructor: 'Carrey Oliver (Founder & Principal Conductor)',
           mode: 'Weekly Studio Rehearsals & Festival Tours',
           credentials: 'The OV Singers Official Ensemble Member',
-          desc: 'Founded in 2015 by Carrey Oliver, The OV Singers is Sabah’s landmark community choir uniting passionate voices aged 15 to 50 for state, national, and international performances.',
+          desc: "Founded in 2015 by Carrey Oliver, The OV Singers is Sabah's landmark community choir uniting passionate voices aged 15 to 50 for state, national, and international performances.",
           curriculum: [
             'Multi-Part Choral Harmony (Soprano, Alto, Tenor, Bass)',
             'Traditional Sabahan & Indigenous Choral Arrangements',
@@ -1702,7 +1744,17 @@
         });
       }
 
-      // 5. Contact Form WhatsApp Redirection
+      // 5. Direct WhatsApp Button (Bot-Protected)
+      const whatsappDirectBtn = document.getElementById('whatsappDirectBtn');
+      if (whatsappDirectBtn) {
+        whatsappDirectBtn.addEventListener('click', () => {
+          openWhatsAppChat(
+            'Hello Oongisvoce Academy of Music, I would like to inquire about music lessons and enrollment.'
+          );
+        });
+      }
+
+      // 6. Contact Form WhatsApp Redirection (Bot-Protected)
       const form = document.getElementById('contactForm');
       if (form) {
         form.addEventListener('submit', (e) => {
@@ -1713,17 +1765,24 @@
           const program = document.getElementById('contactProgram').value;
           const msg = document.getElementById('contactMessage').value.trim();
 
-          const text = encodeURIComponent(
-            `Hello Oongisvoce Academy,\n\n` +
-            `I would like to inquire about enrollment:\n` +
-            `• Name: ${name}\n` +
-            `• Phone: ${phone}\n` +
-            `• Email: ${email}\n` +
-            `• Program: ${program}\n` +
-            (msg ? `• Message: ${msg}\n` : '')
-          );
+          const text =
+            `Hello Oongisvoce Academy,
 
-          window.open(`https://wa.me/60168388726?text=${text}`, '_blank');
+` +
+            `I would like to inquire about enrollment:
+` +
+            `• Name: ${name}
+` +
+            `• Phone: ${phone}
+` +
+            `• Email: ${email}
+` +
+            `• Program: ${program}
+` +
+            (msg ? `• Message: ${msg}
+` : '');
+
+          openWhatsAppChat(text);
           form.reset();
         });
       }
